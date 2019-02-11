@@ -29,6 +29,9 @@ You will see the RDF for the item in the response
 
 ![](https://github.com/beeldengeluid/beng-lod-server/blob/lod-handler-development-mari/resource/images/response.PNG)
 ## Notes
+* Currently, the UI only show application/json as response type. The API though is able to return rdf/xml, json-ld, turtle and n3 formatted data as well. Use the example curl request to experiment with the different response formats.
+![picture of the UI showing response types available](https://github.com/beeldengeluid/beng-lod-server/blob/master/resource/images/dropdown_formats.png)
+
 * The transformation can be used for both GetRecord and Listrecords type of OAI-PMH queries, thus providing a way to both serve single RDF documents on the resource URI and bulk imports for the whole catalogue into some triple store.
 * The transformation is build for the current published records on the OAI-PMH server. There is an indication that the format of these records will change in the future, which will imply that we will have to rewrite the transformation, but the schema can stay pretty stable as-is.
 
