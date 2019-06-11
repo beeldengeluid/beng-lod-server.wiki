@@ -1,0 +1,1 @@
+Note, this is about the schema that describes the structure of Sound and Vision data. For alignments of the GTAA with other domain ontologies, see
