@@ -1,1 +1,1 @@
-Note, this is about the schema that describes the structure of Sound and Vision data. For alignments of the GTAA with other domain ontologies, see
+Note, this is about the schema that describes the structure of Sound and Vision data. For alignments of the GTAA with other domain ontologies, see [this page](https://github.com/beeldengeluid/beng-lod-server/wiki/Alignments-of-the-GTAA-with-other-thesauri-vocabularies) 
