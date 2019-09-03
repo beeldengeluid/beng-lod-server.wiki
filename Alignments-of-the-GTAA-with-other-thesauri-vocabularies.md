@@ -22,6 +22,7 @@ Lessons learned are:
 * Fuzzy matching takes a long time with SpinqueDesk
 * Fingerprinting is a good alternative to fuzzy matching, offering compensation for small differences, e.g. punctuation, special characters, whitespace, while staying close to the original text. Even so, it can produce undesirable results - e.g. F. Lo matching with Flo. 
 * Regexes can be used for custom processing of strings, e.g. to rearrange names in the form 'surname, initials' into 'initials surname'
+* It is very useful to confirm matches of concepts by using other metadata, e.g. when matching artist names based on string matching, to confirm the matches by creating a list of artists that match based on having worked on the same album/track. Matches that appear in both lists are more likely to be correct.
 * All actions in SpinqueDesk are based on processing the data objects. So programming logic needs to also be in terms of the objects - e.g. an if/else can be performed by filtering objects with a regex and having separate processing paths for the True and False outputs
 * The results of different paths can be combined in a Mix block. This also gives a point at which you can easily control what is included, by choosing which results to link in the Mix block
 * It is not possible to define and reuse groups of blocks in SpinqueDesk
