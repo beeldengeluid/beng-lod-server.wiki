@@ -2,7 +2,10 @@ We are currently developing an RDF schema for the DAAN datamodel now used at Sou
 
 We will develop the schema iteratively, allowing opportunities to test it with the data and queries, and to discuss it with metadata and RDF experts. We are starting with a subset of the DAAN model. Some of the things we exclude now will remain excluded - e.g. internal administrative details such as who is the signer - and some will be introduced to the model later on, such as metadata enrichments and timing details of carriers and clips.
 
-It may also be helpful to split the schema, into a core version with all essential metadata fields, and an extended version with more detail (possibly also a technical version with the technical information). This avoids overwhelming a user with unwanted details. The current full and core versions of the schema are shown below. The exact division (and whether a division is desirable) is subject to further testing and discussion. 
+It may also be helpful to split the schema, into a core version with all essential metadata fields, and an extended version with more detail (possibly also a technical version with the technical information). This avoids overwhelming a user with unwanted details.The exact division (and whether a division is desirable) is subject to further testing and discussion. A possible division is given in [this spreadsheet.](https://docs.google.com/spreadsheets/d/15rP7aMZj5nTrf8WFmBTgBwSIoobM7t3febRGse6rHAg/edit?usp=sharing).  The current full version of the schema is shown below. 
+
+## Full schema
+![Beng Full Schema](https://github.com/beeldengeluid/beng-lod-server/blob/daan-schema/resource/images/bengSchema.png)
 
 ## Simplifications of model
 * Logtrackitems have been split into the concepts Clip (for scene descriptions) and Enrichment (in the future, for enrichments such as speech recognition, term extraction etc.) 
@@ -33,8 +36,4 @@ Note these are **currently** excluded, they may be added later, as we extend the
 * Segments and logtrackitems (with the exception of descriptive fields for Scene Description logtrack items, which have been modelled as a Clip) - these are relevant for timing information and for enrichments, but this is quite complex as well as being specialist information (possibly also subject to copyright in the case of enrichments), so we are leaving this for later
 * Various individual fields (see detailed information [here](https://docs.google.com/spreadsheets/d/15rP7aMZj5nTrf8WFmBTgBwSIoobM7t3febRGse6rHAg/edit#gid=1100180947)), in particular for carriers
 
-## Full schema
-![Beng Full Schema](https://github.com/beeldengeluid/beng-lod-server/blob/daan-schema/resource/images/bengSchema.png)
 
-## Core schema 
-![Beng Core Schema](https://github.com/beeldengeluid/beng-lod-server/blob/daan-schema/resource/images/beng-core.png)
