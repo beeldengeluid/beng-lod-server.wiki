@@ -17,3 +17,5 @@ Refer to https://github.com/beeldengeluid/x-omgeving/wiki#overview-future-data-i
     - By querying an RDF triplestore for the subset
 - Query the RDF data
     - Make the triples accessible via a SPARQL endpoint (are there more options than just doing this with a triplestore?)
+
+Note that depending on the choice for the first step, the options in the second step may be more or less complicated. We may also choose for multiple options in parallel, depending on users' needs. 
