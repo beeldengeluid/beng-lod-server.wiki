@@ -9,3 +9,4 @@
 | Suitability for Media Suite | Limited to publicly available metadata | Same data as Media Suite | |
 | Suitability for public LOD | Yes | Data would have to be filtered | |
 | Performance | Ad hoc access is fast enough for easy browsing | Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed). Need to test with Storage API for ad hoc access | Loading to triple store is slow, but this is common to both|
+| Fit with x-omgeving | Stand-alone | Could combine with backbone for Elastic Search - but is this desirable? | |
