@@ -16,4 +16,4 @@ Both methods currently use the RDF schema as a basis for converting the data. In
 | Suitability for public LOD | Yes | Data would have to be filtered | |
 | Performance | Ad-hoc access is fast enough for easy browsing | Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed). Ad-hoc access is fast enough for easy browsing | Loading to triple store is slow, but this is common to both|
 | Fit with x-omgeving | Stand-alone | beng-lod-server is stand-alone. Could combine backbone import with backbone import for Elastic Search - but is this desirable? | |
-| Ease of maintaining | Adds an additional data source to the x-omgeving. Code is a single project | Reuses an existing data source. Code is split over two projects | |
+| Ease of maintaining | Adds an additional data source to the x-omgeving. Code is a single project. Requires additional scripts for retrieving subsets, initial loading and updates | Reuses an existing data source. Code is split over two projects. Requires an additional script for retrieving subsets | |
