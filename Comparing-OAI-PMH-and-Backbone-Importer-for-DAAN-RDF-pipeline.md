@@ -2,7 +2,9 @@ OAI-PMH and the Backbone importer are two potential solutions for the first step
 
 The OAI-PMH method for producing RDF triples from DAAN is implemented in a single project, the beng-lod-server (daan-oai-to-rdf branch). The backbone method for producing RDF triples from DAAN is implemented in two projects, the x-omgeving-backbone-rdf project (in GitLab) for creating RDF from an initial import and from updates, and the beng-lod-server project (daan-storage-api-to-rdf branch) for ad-hoc access to specific resources via the Storage API. (Note: should there be issues with using the Storage API, then an alternative way to get ad-hoc access to the data would be via a triple store.) For some actions an additional script would be required (e.g. to retrieve triples for a subset of resources). These scripts have not been implemented.
 
-Both methods currently use the RDF schema as a basis for converting the data. In the future we will consider using [RML](http://rml.io/) for this conversion instead. The triples produced by the methods can then be delivered to users, but that is a job for the later steps in the pipeline, it is not considered here.
+Both methods currently use the RDF schema as a basis for converting the data. In the future we will consider using [RML](http://rml.io/) for this conversion instead. 
+
+The triples produced by both methods can then be delivered to users, but that is a job for the later steps in the pipeline, it is not considered here.
 
 | Factor       | OAI-PMH | Backbone  | Comment |
 |:-------------: |:-------------:| :-------------:| :-------------:|
@@ -17,3 +19,4 @@ Both methods currently use the RDF schema as a basis for converting the data. In
 | Performance | Ad-hoc access is fast enough for easy browsing | Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed). Ad-hoc access is fast enough for easy browsing | Loading to triple store is slow, but this is common to both|
 | Fit with x-omgeving | Stand-alone | beng-lod-server is stand-alone. Could combine backbone import with backbone import for Elastic Search - but is this desirable? | |
 | Ease of maintaining | Adds an additional data source to the x-omgeving. Code is a single project. Requires additional scripts for retrieving subsets, initial loading and updates | Reuses an existing data source. Code is split over two projects. Requires an additional script for retrieving subsets | |
+| Dependencies | Dependent on OAI-PMH | Dependent on Storage API and backbone pusher | Do we have any idea of how well these are going to be supported/maintained over coming years? What sort of capacity do they have? Are there any restrictions on the load we are allowed to place on them? | 
