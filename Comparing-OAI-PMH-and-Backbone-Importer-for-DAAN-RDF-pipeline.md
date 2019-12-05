@@ -12,7 +12,7 @@ The triples produced by both methods can then be delivered to users, but that is
 | Initial load | Yes, requires additional script to get IDs for retrieval (via OAI)| Yes ||
 | Retrieval of specific set of data (e.g. the Polygoon collection)| Yes, requires additional script to get IDs for retrieval |  Yes, requires additional script to get IDs for retrieval | Can retrieve IDs from the OAI if want a date range, for other subsets of the data would need to query an ES index or a triple store|
 | Incremental updates |  Yes, requires additional script to get IDs for retrieval (via OAI)| Yes |  | 
-| Upload to triple store | Yes | Yes | Both produce triples, options for further upload are then the same for either option (either updating the triple store directly or saving resources to turtle files that are then uploaded)|
+| Upload to triple store | Yes | Yes | Both produce triples, methods for uploading these triples are then the same for either option (either updating the triple store directly or saving resources to turtle files that are then uploaded)|
 | Reconciliation of GTAA concepts | Yes | Yes | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
 | Suitability for Media Suite LD | No, limited to publicly available metadata | Yes, same data as Media Suite | |
 | Suitability for public LOD | Yes | Yes, but data would have to be filtered | |
