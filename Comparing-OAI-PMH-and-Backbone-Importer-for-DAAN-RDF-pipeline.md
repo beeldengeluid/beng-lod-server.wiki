@@ -12,11 +12,11 @@ The triples produced by both methods can then be delivered to users, but that is
 | Initial load | Yes, requires additional script to get IDs for retrieval (via OAI)| Yes ||
 | Retrieval of specific set of data (e.g. the Polygoon collection)| Yes, requires additional script to get IDs for retrieval |  Yes, requires additional script to get IDs for retrieval | Can retrieve IDs from the OAI if want a date range, for other subsets of the data would need to query an ES index or a triple store|
 | Incremental updates |  Yes, requires additional script to get IDs for retrieval (via OAI)| Yes |  | 
-| Upload to triple store | Yes | Yes | Both produce turtle files, upload step is then identical |
-| Reconciliation of GTAA concepts | automatically | automatically | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
-| Suitability for Media Suite LD| Limited to publicly available metadata | Same data as Media Suite | |
-| Suitability for public LOD | Yes | Data would have to be filtered | |
-| Performance | Ad-hoc access is fast enough for easy browsing | Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed). Ad-hoc access is fast enough for easy browsing | Loading to triple store is slow, but this is common to both|
+| Upload to triple store | Yes | Yes | Both produce triples, options for further upload are then the same for either option (either updating the triple store directly or saving resources to turtle files that are then uploaded)|
+| Reconciliation of GTAA concepts | Yes | Yes | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
+| Suitability for Media Suite LD | No, limited to publicly available metadata | Yes, same data as Media Suite | |
+| Suitability for public LOD | Yes | Yes, but data would have to be filtered | |
+| Performance | Ad-hoc access is fast enough for easy browsing | Ad-hoc access is fast enough for easy browsing. Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed).  | Loading to triple store is slow, but this is common to both |
 | Fit with x-omgeving | Stand-alone | beng-lod-server is stand-alone. Could combine backbone import with backbone import for Elastic Search - but is this desirable? | |
 | Ease of maintaining | Adds an additional data source to the x-omgeving. Code is a single project. Requires additional scripts for retrieving subsets, initial loading and updates | Uses a data source that is already in use in the x-omgeving. Code is split over two projects. Requires an additional script for retrieving subsets | |
 | Dependencies | Dependent on OAI-PMH | Dependent on Storage API and backbone pusher | Do we have any idea of how well these are going to be supported/maintained over coming years? What sort of capacity do they have? Are there any restrictions on the load we are allowed to place on them? | 
