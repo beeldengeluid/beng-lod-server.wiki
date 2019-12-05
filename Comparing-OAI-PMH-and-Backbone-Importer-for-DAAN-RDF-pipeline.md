@@ -1,6 +1,8 @@
-The OAI-PMH method for getting RDF from DAAN is implemented in a single project, the beng-lod-server (daan-oai-to-rdf branch). The backbone method for getting RDF from DAAN is implemented in two projects, the x-omgeving-backbone-rdf project (in GitLab) for creating RDF from an initial import and from updates, and the beng-lod-server project (daan-storage-api-to-rdf branch) for ad-hoc access to specific resources via the Storage API. Note: should there be issues with using the Storage API, then an alternative way to get ad-hoc access to the data would be via a triple store. 
+OAI-PMH and the Backbone importer are two potential solutions for the first step in the [LOD pipeline](https://github.com/beeldengeluid/beng-lod-server/wiki/LOD-pipeline), for making NISV data available as linked data. This first step requires RDF triples to be produced from DAAN data.
 
-Both methods currently use the RDF schema as a basis for converting the data. In the future we will consider using [RML](http://rml.io/) for this conversion instead. 
+The OAI-PMH method for producing RDF triples from DAAN is implemented in a single project, the beng-lod-server (daan-oai-to-rdf branch). The backbone method for producing RDF triples from DAAN is implemented in two projects, the x-omgeving-backbone-rdf project (in GitLab) for creating RDF from an initial import and from updates, and the beng-lod-server project (daan-storage-api-to-rdf branch) for ad-hoc access to specific resources via the Storage API. (Note: should there be issues with using the Storage API, then an alternative way to get ad-hoc access to the data would be via a triple store.) 
+
+Both methods currently use the RDF schema as a basis for converting the data. In the future we will consider using [RML](http://rml.io/) for this conversion instead. The triples produced by the methods can then be delivered to users, but that is a job for the later steps in the pipeline, it is not considered here.
 
 | Factor       | OAI-PMH | Backbone  | Comment |
 |:-------------: |:-------------:| :-------------:| :-------------:|
@@ -9,8 +11,8 @@ Both methods currently use the RDF schema as a basis for converting the data. In
 | Retrieval of specific set of data (e.g. the Polygoon collection)| Yes, requires additional script to get IDs for retrieval |  Yes, requires additional script to get IDs for retrieval | Can retrieve IDs from the OAI if want a date range, for other subsets of the data would need to query an ES index or a triple store|
 | Incremental updates |  Yes, requires additional script to get IDs for retrieval (via OAI)| Yes |  | 
 | Upload to triple store | Yes | Yes | Both produce turtle files, upload step is then identical |
-| Reconciliation of GTAA concepts | automatically | automatically | reconciliation is done as an integral part of the conversion to RDF |
-| Suitability for Media Suite | Limited to publicly available metadata | Same data as Media Suite | |
+| Reconciliation of GTAA concepts | automatically | automatically | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
+| Suitability for Media Suite LD| Limited to publicly available metadata | Same data as Media Suite | |
 | Suitability for public LOD | Yes | Data would have to be filtered | |
-| Performance | Ad hoc access is fast enough for easy browsing | Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed). Ad-hoc access with Storage API is similar | Loading to triple store is slow, but this is common to both|
-| Fit with x-omgeving | Stand-alone | Could combine with backbone for Elastic Search - but is this desirable? | |
+| Performance | Ad-hoc access is fast enough for easy browsing | Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed). Ad-hoc access is fast enough for easy browsing | Loading to triple store is slow, but this is common to both|
+| Fit with x-omgeving | Stand-alone | beng-lod-server is stand-alone. Could combine backbone import with backbone import for Elastic Search - but is this desirable? | |
