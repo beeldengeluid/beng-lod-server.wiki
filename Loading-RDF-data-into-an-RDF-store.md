@@ -1,6 +1,6 @@
 THIS PAGE NEEDS TO BE UPDATED
 
-Earlier within ClariahCore, an importing method was developed by Carlos, that dumped triples from the Elasticsearch index into Turtle files, that were subsequently used when starting a Virtuoso Docker instance that loaded the Turtle files. This works pretty well for small datasets, but the NISV catalog metadata dataset is quite large and changes regularly, so the available solution didn't seem to work for our needs. 
+Earlier within ClariahCore, an importing method was developed by Carlos, that dumped triples from the Elasticsearch index into Turtle files, that were subsequently used when starting a Virtuoso Docker instance that loaded the Turtle files. This works pretty well for small datasets, but the NISV catalog metadata dataset is quite large and changes regularly, so question is whether the available solution is working good enough for our needs. We need to evaluate that.
 
 SPARQL 1.1 defines update queries that enable to `INSERT DATA <triples>` or `LOAD <resource>` into a RDF store. Using `INTO GRAPH <named-graph-uri>` data is added to a specific graph, instead of the default. Initially, all NISV data was loaded in the graph with named uri: http://data.rdlabs.beeldengeluid.nl/lod/. Using SPARQL update it is also possible to `DELETE <resources>`, that can be the equivalent for the status changes in the OAI-PMH records. These have a status attribute that can contain the value 'deleted'. Currently, the process of updating changed records is not in place.
 
