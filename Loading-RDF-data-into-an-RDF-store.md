@@ -1,4 +1,5 @@
-THIS PAGE NEEDS TO BE UPDATED
+THIS PAGE NEEDS TO BE TRANSFERED TO ANOTHER LOCATION 
+THIS REPOSITORY IS HANDLING THE LOADING TO RDF STORE STUFF: https://github.com/beeldengeluid/lod-importer
 
 Earlier within ClariahCore, an importing method was developed by Carlos, that dumped triples from the Elasticsearch index into Turtle files, that were subsequently used when starting a Virtuoso Docker instance that loaded the Turtle files. This works pretty well for small datasets, but the NISV catalog metadata dataset is quite large and changes regularly, so question is whether the available solution is working good enough for our needs. We need to evaluate that.
 
