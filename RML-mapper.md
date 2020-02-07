@@ -40,9 +40,10 @@ We have tested RML with a core set of metadata fields - title, description, crea
 * Use with remote sources
 * Use with JSON
 * Calling the java mapper from Python
+* Mapping all the fields (except for carrier fields, which we are at present not interested in for linked data)
 
 ### Preliminary conclusions
-Although there are points of concern, RML appears promising enough to make it worthwhile expanding the test to trying out JSON, with remote sources, and adding more metadata fields. We will also look into the questions listed above
+Although there are points of concern, RML appears promising enough to make it worthwhile expanding the test to look at the remaining questions above.
 
 ### References
 * [RML site](http://rml.io/index.html)
