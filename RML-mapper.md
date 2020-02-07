@@ -1,4 +1,4 @@
-RML defines mappings from relational sources, e.g. JSON, CSV or XML, to RDF. It allows you to specify how to iterate through the source, and what the path is that will get the property you want (using Xpath for XML). The mapping is defined in such a way as to be reusable for another data format with minimal adaptions. Both remote sources and local files can be mapped. A single mapping can also combine sources of different formats (not yet an issue for us). The specification is planned to be submitted to be a standard, but is still in draft after six years.
+RML defines mappings from relational sources, e.g. JSON, CSV or XML, to RDF. It allows you to specify how to iterate through the source, and what the path is that will get the property you want (using Xpath for XML). The mapping is defined in such a way as to be reusable for another data format with minimal adaptions. Both remote sources and local files can be mapped. A single mapping can also combine sources of different formats (not yet an issue for us). The specification is planned to be submitted to be a standard, but is still in draft after six years. The specification is implemented in a Java mapper.
 
 In [this issue](https://github.com/beeldengeluid/beng-lod-server/issues/64) we looked at the suitability of RML for creating linked data for our archive. We have potentially two different data formats - XML (OAI-PMH) and JSON (backbone), and we see a possible benefit of RML in allowing us to map both data types in the same way. An additional benefit could be the fact that RML is based on standards.
 
@@ -35,8 +35,11 @@ We have tested RML with a core set of metadata fields - title, description, crea
 * At present, the mapping only works if the namespace prefixes are removed from the qnames in the XML (e.g. bg:title -> bg_title). A brief attempt to fix this by setting the XML context in the Xpath in the RMLmapper failed.
 * The resource URI can't be created using the prefix, need the full URL (which gives more chance for a typing error)
 
-### Questions needing further investigation  
+### Questions needing further investigation/testing  
 * Use of qnames in output RDF to improve readability
+* Use with remote sources
+* Use with JSON
+* Calling the java mapper from Python
 
 ### Preliminary conclusions
 Although there are points of concern, RML appears promising enough to make it worthwhile expanding the test to trying out JSON, with remote sources, and adding more metadata fields. We will also look into the questions listed above
