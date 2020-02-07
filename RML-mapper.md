@@ -1,0 +1,1 @@
+RML defines mappings from relational sources, e.g. JSON, CSV or XML, to RDF. It allows you to specify how to iterate through the source, and what the path is that will get the property you want (using Xpath for XML). 
