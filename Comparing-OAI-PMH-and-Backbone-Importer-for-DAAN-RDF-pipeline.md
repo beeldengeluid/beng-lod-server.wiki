@@ -6,6 +6,24 @@ Both methods currently use the RDF schema as a basis for converting the data. In
 
 The triples produced by both methods can then be delivered to users, but that is a job for the later steps in the pipeline, it is not considered here.
 
+Key concepts to include in the Linked data are:
+* Hierarchy series/season/programme/scene description
+* Title 
+* Genre
+* Catalog
+* Distribution channel
+* Carrier type? (we exclude this for present due to low performance when including all carriers)
+* Sort date
+* Broadcaster
+* Summary/Description
+* Network
+* Link to item online
+* People (Executive/creator/personname…)
+* Rights
+* Locations (recording, museum, and just location)
+* Keywords
+
+
 | Factor       | OAI-PMH | Backbone  | Comment |
 |:-------------: |:-------------:| :-------------:| :-------------:|
 | Ad-hoc access | Yes | Yes | |
@@ -14,6 +32,7 @@ The triples produced by both methods can then be delivered to users, but that is
 | Incremental updates |  Yes, requires additional script to get IDs for retrieval (via OAI)| Yes |  | 
 | Upload to triple store | Yes | Yes | Both produce triples, methods for uploading these triples are then the same for either option (either updating the triple store directly or saving resources to turtle files that are then uploaded)|
 | Reconciliation of GTAA concepts | Yes | Yes | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
+| Availability of core fields (see above) | All except link to online | All except link to online | Not sure if this field exists in DAAN | 
 | Availability of subtitles | No | Yes | Questionable whether we are interested in subtitles in linked data |
 | Availability of rights information | Yes e.g. [this program](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Yes | I wonder if some or all fields may be removed when the OAI-PMH goes into production, as there are e.g. email addresses and telephone numbers in the rights note. I also wonder if we should even show such fields in the Media Suite |
 | Suitability for Media Suite LD | No, limited to publicly available metadata | Yes, same data as Media Suite | |
