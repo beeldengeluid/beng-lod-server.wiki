@@ -1,13 +1,29 @@
 ## Introduction
 
-This page describes the work to be done for the NISV knowledge graph to be operational and ready for use by Media Suite users.
+Datasets today are more meaningful when combined with 'external' sources. More interlinked data means that missing data from dataset A can be provided by dataset B in a way that questions can be answered that could not be answered by using the dataset on its own. Nowadays most data are either available in free text (in HTML or descriptive text fields) or in structured databases. This way, it is possible to create fast search services, but the data within the indexes is purely text strings or dates, not entities that are linked to other data sources. For that, we need a knowledge graph: the linked datasets loaded and ready to be queried in an RDF store. One requirement for linking datasets is that resources in the dataset are provided with identifiers in a global web space or URI's. Another is that the dataset is provided in RDF, so that not only the data but also the data model is properly described and available. There are more requirements, like providing discoverable datasets, the reuse of already available often used data models and the use of references to common controlled vocabularies.
 
-Datasets today are more meaningful when combined with 'external' resources. More interlinked data means that missing data from dataset A can be provided by dataset B in a way that questions can be answered that could not be answered by using the dataset on its own. One requirement for linking data is that it uses URI's or identifiers in a global web space. The other is that the dataset is provided in RDF, so that not only the data but also the data model is properly described and available. At the NISV we have two datasets that are linked and are to be provided in one NISV Knowledge graph: the catalogue (currently provided in our own NISV scheme) and the thesaurus (provided in SKOS). The data is loaded in an RDF store and thereby SPARQL queries can be fired.
+At the NISV we have two datasets that are linked and are provided in one NISV Knowledge graph: the catalogue (currently provided in our own NISV scheme) and the thesaurus (provided in SKOS). The data is loaded in an RDF store and a  SPARQL endpoint is available so the data can be queried.
 
-Legislation is a limiting circumstance. Copyright- and pricacy (among several others are limiting the open usage of the data. Clariah users now interact with the NISV data using the Media Suite after a secure login. The same authentication and authorisation facility might be used for the search API, in a way that researchers with programming skils can directly interact with the full text search. When attached to the Clariah API, SPARQL requests can be sent to interact with the NISV Knowledge graph.
+Legislation is a limiting circumstance. Copyright- and pricacy (among several other laws) are limiting the open usage of the data. Clariah users now interact with the NISV data using the Media Suite after a secure login. The same authentication and authorisation facility might be used for the search API, in a way that researchers with programming skils can directly interact with the full text search. When attached to the Clariah API, SPARQL requests can be sent to interact with the NISV Knowledge graph.
  
 ## Roadmap
 
+A transition from existing systems and data formats to a knowledge graph is not easy. In the end, we might have catalogue management systems that provides linked data at the source, but in the meantime we need an intermediate architecture that acts as a wrapper around current infrastructure. Within WP5 we have developed models, tools and servers that provide the functionality that is needed for a proper knowledge graph. Our components are:
+* a data model in RDF close to our catalogue data,
+* a webserver serving linked data for each resource in our data domain,
+* components for transformation of existing structures to the RDF target structure, 
+* components for transfering data from existing infrastructure to an RDF store,
+* an API that can be queried by registered Clariah users.
 
+### Milestones
+#### iMMix
+* BENG-LOD server (wrapper around the immix data)
+* immix catalogue data loaded in a named graph
+* all thesauri data from OpenSKOS loaded in a named graph
+* reconciliation of the catalogue data against the thesaurus
 
-Milestones
+#### DAAN
+* DAAN2LOD server
+* DAAN catalogue data loaded in a named graph
+* all thesauri data from OpenSKOS loaded in a named graph
+* attach the SPARQL endpoint to the Clariah API
