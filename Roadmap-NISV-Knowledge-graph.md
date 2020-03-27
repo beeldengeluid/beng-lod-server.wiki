@@ -4,7 +4,7 @@ Datasets today are more meaningful when combined with 'external' sources. More i
 
 At the NISV we have two datasets that are linked and are provided in one NISV Knowledge graph: the catalogue (currently provided in our own NISV scheme) and the thesaurus (provided in SKOS). The data is loaded in an RDF store and a  SPARQL endpoint is available so the data can be queried.
 
-Legislation is a limiting circumstance. Copyright- and pricacy (among several other laws) are limiting the open usage of the data. Clariah users now interact with the NISV data using the Media Suite after a secure login. The same authentication and authorisation facility might be used for the search API, in a way that researchers with programming skils can directly interact with the full text search. When attached to the Clariah API, SPARQL requests can be sent to interact with the NISV Knowledge graph.
+Legislation is a limiting circumstance. Copyright- and pricacy (among several other laws) are limiting the open usage of the data. Clariah users now interact with the NISV data using the Media Suite after a secure login. The same authentication and authorisation facility might be used for the search API, in a way that researchers with programming skills can directly interact with the full text search index. Our aim is to attach our SPARQL endpoint to the Clariah API, so that SPARQL requests can be sent to interact with the NISV Knowledge graph.
  
 ## Roadmap
 
