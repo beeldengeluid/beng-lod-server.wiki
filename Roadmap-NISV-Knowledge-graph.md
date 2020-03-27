@@ -13,6 +13,7 @@ A transition from existing systems and data formats to a knowledge graph is not 
 * a webserver serving linked data for each resource in our data domain,
 * components for transformation of existing structures to the RDF target structure, 
 * components for transfering data from existing infrastructure to an RDF store,
+* a server that hosts the RDF store based on the ClioPatria Docker image, 
 * an API that can be queried by registered Clariah users.
 
 ### Milestones
