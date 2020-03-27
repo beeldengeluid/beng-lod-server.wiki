@@ -23,7 +23,7 @@ A transition from existing systems and data formats to a knowledge graph is not 
 * reconciliation of the catalogue data against the thesaurus
 
 #### DAAN
-* DAAN2LOD server
+* DAAN2LOD server (wrapper around the DAAN infrastructure)
 * DAAN catalogue data loaded in a named graph
 * all thesauri data from OpenSKOS loaded in a named graph
 * attach the SPARQL endpoint to the Clariah API
