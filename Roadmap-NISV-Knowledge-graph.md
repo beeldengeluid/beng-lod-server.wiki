@@ -8,24 +8,29 @@ Legislation is a limiting circumstance. Copyright- and pricacy (among several ot
  
 ## Roadmap
 
-A transition from existing systems and data formats to a knowledge graph is not easy. In the end, we might have catalogue management systems that provides linked data at the source, but in the meantime we need an intermediate architecture that acts as a wrapper around current infrastructure. Within WP5 we have developed models, tools and servers that provide the functionality that is needed for a proper knowledge graph. Our components are:
-* a data model in RDF close to our catalogue data,
-* human readable pages explaining the data model,
-* a webserver serving linked data for each resource in our data domain,
-* components for transformation of existing structures to the RDF target structure, 
-* components for transfering data from existing infrastructure to an RDF store,
-* a server that hosts the RDF store based on the ClioPatria Docker image, 
-* an API that can be queried by registered Clariah users.
+A transition from existing systems and data formats to a knowledge graph is not easy. In the end, we might have catalogue management systems that provides linked data at the source, but in the meantime we need an intermediate architecture that acts as a wrapper around current infrastructure. Within WP5 we have developed models, tools and servers that provide the functionality that is needed for a proper knowledge graph. 
 
-### Milestones
-#### iMMix
-* BENG-LOD server (wrapper around the immix data)
-* immix catalogue data loaded in a named graph
-* all thesauri data from OpenSKOS loaded in a named graph
-* reconciliation of the catalogue data against the thesaurus
+| Linked data components |
+| --- |
+| An RDFS data model as close as possible to the catalogue data |
+| Human readable HTML pages explaining the data model |
+| Webserver serving linked data for each resource in our data domain |
+| Components for transformation of existing structures to the RDF target structure |
+| Components for transfering data from existing infrastructure to an RDF store |
+| Server that hosts the RDF store based on the ClioPatria Docker image |
+| API that can be queried by registered Clariah users |
 
-#### DAAN
-* DAAN2LOD server (wrapper around the DAAN infrastructure)
-* DAAN catalogue data loaded in a named graph
-* all thesauri data from OpenSKOS loaded in a named graph
-* attach the SPARQL endpoint to the Clariah API
+## Milestones
+| iMMix data | Status |
+| --- | --- |
+| beng-lod server (wrapper around the iMMix data) | Ready |
+| iMMix catalogue data loaded in a named graph | Ready |
+| All thesauri data from OpenSKOS loaded in a named graph | In progress |
+| Reconciliation of the catalogue data against the thesaurus | Waiting |
+
+| DAAN data | Status |
+| --- | --- |
+| DAAN2LOD server (wrapper around the DAAN infrastructure) | In progress |
+| DAAN catalogue data loaded in a named graph | Todo |
+| All thesauri data from OpenSKOS loaded in a named graph | Todo |
+| Attach the SPARQL endpoint to the Clariah API | Todo |
