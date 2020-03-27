@@ -10,6 +10,7 @@ Legislation is a limiting circumstance. Copyright- and pricacy (among several ot
 
 A transition from existing systems and data formats to a knowledge graph is not easy. In the end, we might have catalogue management systems that provides linked data at the source, but in the meantime we need an intermediate architecture that acts as a wrapper around current infrastructure. Within WP5 we have developed models, tools and servers that provide the functionality that is needed for a proper knowledge graph. Our components are:
 * a data model in RDF close to our catalogue data,
+* human readable pages explaining the data model,
 * a webserver serving linked data for each resource in our data domain,
 * components for transformation of existing structures to the RDF target structure, 
 * components for transfering data from existing infrastructure to an RDF store,
