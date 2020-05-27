@@ -1,7 +1,7 @@
 ## Clariah
 * PNV
- * https://www.huygens.knaw.nl/person-name-vocabulary/
- * https://www.nationaalarchief.nl/archiveren/nieuws/initiatief-linked-data-player-wint-hackalod-2019
+  * https://www.huygens.knaw.nl/person-name-vocabulary/
+  * https://www.nationaalarchief.nl/archiveren/nieuws/initiatief-linked-data-player-wint-hackalod-2019
 * Simple Event Model
 ## NDE
 * [Termennetwerk](https://www.netwerkdigitaalerfgoed.nl/kennis-en-voorzieningen/digitaal-erfgoed-bruikbaar/termennetwerk/)
