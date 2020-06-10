@@ -9,3 +9,4 @@
 ## Miscellaneous
 * Grlc
   * for making it easier to develop an application that uses sparql queries, by hiding the sparql functionality in the grlc API
+* [Linked Data fragments](https://linkeddatafragments.org/)
