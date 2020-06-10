@@ -1,10 +1,12 @@
 ## Clariah
-* PNV
-  * https://www.huygens.knaw.nl/person-name-vocabulary/
-  * https://www.nationaalarchief.nl/archiveren/nieuws/initiatief-linked-data-player-wint-hackalod-2019
-* Simple Event Model
+* [Person Name Vocabulary](https://www.huygens.knaw.nl/person-name-vocabulary/)
+* [Simple Event Model Ontology](https://semanticweb.cs.vu.nl/2009/11/sem/)
+
 ## NDE
 * [Termennetwerk](https://www.netwerkdigitaalerfgoed.nl/kennis-en-voorzieningen/digitaal-erfgoed-bruikbaar/termennetwerk/)
+
+## Nationaal Archief
+* [Ontologie nationaal Archief](https://www.nationaalarchief.nl/archiveren/kennisbank/ontologie)
 
 ## Beeld en Geluid
 * GTAA
