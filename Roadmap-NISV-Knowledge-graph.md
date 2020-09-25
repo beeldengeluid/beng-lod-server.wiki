@@ -26,7 +26,7 @@ A transition from existing systems and data formats to a knowledge graph is not 
 | beng-lod server (wrapper around the iMMix data) | Ready |
 | iMMix catalogue data loaded in a named graph | Ready |
 | All thesauri data from OpenSKOS loaded in a named graph | Ready |
-| Reconciliation of the catalogue data against the thesaurus | In progress |
+| Reconciliation of the catalogue data against the thesaurus | Ready |
 
 | DAAN data | Status |
 | --- | --- |
