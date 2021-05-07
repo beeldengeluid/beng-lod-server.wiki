@@ -1,5 +1,9 @@
 Welcome to the beng-lod-server wiki!
 
+****THIS PAGE IS OUTDATED****
+
+****THE OAI2LOD SERVER IS NOW REPLACED WITH A NEW DAAN2LOD SERVER****
+
 * `/resource` contains XSLT transformations and the RDF schema for Beeld en Geluid data.
 * `/src` contains the source code for the Flask webserver.
 
