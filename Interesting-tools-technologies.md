@@ -13,3 +13,10 @@
 
 ## HDT
 * [HDT lib](https://www.rdfhdt.org/) for converting RDF data to HDT.
+
+## JSON-LD
+* [JSON-LD Playground](https://json-ld.org/playground/) place where you can validate your JSON-LD docs.
+* [rdflib-jsonld](https://pypi.org/project/rdflib-jsonld/) plugin for managing JSON-LD in Python
+
+## Content negotiation
+* [Content negotiation by profile](https://www.w3.org/TR/dx-prof-conneg/)
