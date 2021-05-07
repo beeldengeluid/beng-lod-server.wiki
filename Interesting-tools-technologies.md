@@ -13,6 +13,7 @@
 
 ## HDT
 * [HDT lib](https://www.rdfhdt.org/) for converting RDF data to HDT.
+* [Comunica framework and HDT](https://comunica.dev/docs/query/advanced/hdt/)
 
 ## JSON-LD
 * [JSON-LD Playground](https://json-ld.org/playground/) place where you can validate your JSON-LD docs.
