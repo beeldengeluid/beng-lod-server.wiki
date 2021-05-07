@@ -20,3 +20,6 @@
 
 ## Content negotiation
 * [Content negotiation by profile](https://www.w3.org/TR/dx-prof-conneg/)
+
+## RDF
+* [RDF Raptor library](https://librdf.org/raptor/)
