@@ -10,3 +10,5 @@ Design decisions
 - We will remove classes that contain only one property. E.g. MainTitle only contains the property title, so this will be replaced by the property hasMainTitle
 - [As properties should not have more than one domain in RDF](https://stackoverflow.com/questions/23724182/rdfs-same-property-for-multiple-domains), and we don't want to use owl:union, we will create superclasses where necessary to be able to describe the domain of the property
 - An overview of the changes in classes and properties can be found [here] (https://docs.google.com/spreadsheets/d/1EANmYMOagq8fZhzAV7h6GXbt6bVEHeQQXNctPazPiAI/edit?usp=sharing)
+
+* An interactive page for navigating the schema classes and properties can be found [here](http://data.rdlabs.beeldengeluid.nl/schema/). Note that this site is yet only internal (start NISV VPN). The Open Data Lab might be the initiative that opens up information on this data.
