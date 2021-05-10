@@ -30,3 +30,7 @@
 * [...more comunica](https://github.com/comunica/comunica/tree/master/packages/actor-init-sparql#readme) Comunica readme
 * [grlc](https://grlc.io/) for making it easier to develop an application that uses sparql queries, by hiding the sparql functionality in the grlc API
 * [Linked Data fragments](https://linkeddatafragments.org/) Query the Web of data on Web-scale by moving intelligence from servers to clients.
+
+## Docker
+* [Docker Comunica](https://hub.docker.com/r/comunica/actor-init-sparql) Automated build for @comunica/actor-init-sparql
+* [Docker Cliopatria](https://hub.docker.com/r/jrvosse/cliopatria) contains the code to build docker image for ClioPatria.
