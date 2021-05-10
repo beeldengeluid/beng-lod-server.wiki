@@ -20,7 +20,7 @@
 * [Content negotiation by profile](https://www.w3.org/TR/dx-prof-conneg/) describes how Internet clients may negotiate for content provided by servers based on data profiles.
 
 ## RDF
-* [RDF Raptor library](https://librdf.org/raptor/)
+* [RDF Raptor library](https://librdf.org/raptor/) Raptor is a free software / Open Source C library that provides a set of parsers and serializers that generate Resource Description Framework (RDF) triples by parsing syntaxes or serialize the triples into a syntax.
 
 ## RML
 * [RML mapping language tools](https://rml.io/)
