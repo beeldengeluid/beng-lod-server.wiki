@@ -27,7 +27,7 @@
 
 ## Knowledge graph querying
 * [Comunica framework](https://comunica.dev/) A knowledge graph querying framework. Flexible SPARQL and GraphQL over decentralized RDF on the Web.
-* [...more comunica](https://github.com/comunica/comunica/tree/master/packages/actor-init-sparql#readme) Comunica readme
+* [Comunica readme](https://github.com/comunica/comunica/tree/master/packages/actor-init-sparql#readme) Comunica SPARQL is a SPARQL query engine for JavaScript for querying over decentralized RDF knowledge graphs on the Web.
 * [grlc](https://grlc.io/) for making it easier to develop an application that uses sparql queries, by hiding the sparql functionality in the grlc API
 * [Linked Data fragments](https://linkeddatafragments.org/) Query the Web of data on Web-scale by moving intelligence from servers to clients.
 
