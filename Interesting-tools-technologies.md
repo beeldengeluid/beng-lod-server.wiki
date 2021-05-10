@@ -23,7 +23,7 @@
 * [RDF Raptor library](https://librdf.org/raptor/) Raptor is a free software / Open Source C library that provides a set of parsers and serializers that generate Resource Description Framework (RDF) triples by parsing syntaxes or serialize the triples into a syntax.
 
 ## RML
-* [RML mapping language tools](https://rml.io/)
+* [RML mapping language tools](https://rml.io/) Easily generate high-quality knowledge graphs with RML.io
 
 ## Knowledge graph querying
 * [Comunica framework](https://comunica.dev/) A knowledge graph querying framework. Flexible SPARQL and GraphQL over decentralized RDF on the Web.
