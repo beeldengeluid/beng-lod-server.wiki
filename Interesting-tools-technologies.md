@@ -26,7 +26,6 @@
 * [RML mapping language tools](https://rml.io/)
 
 ## Knowledge graph querying
-* [Comunica framework](https://comunica.dev/)
-* [grlc](https://grlc.io/)
-  * for making it easier to develop an application that uses sparql queries, by hiding the sparql functionality in the grlc API
-* [Linked Data fragments](https://linkeddatafragments.org/)
+* [Comunica framework](https://comunica.dev/) A knowledge graph querying framework. Flexible SPARQL and GraphQL over decentralized RDF on the Web.
+* [grlc](https://grlc.io/) for making it easier to develop an application that uses sparql queries, by hiding the sparql functionality in the grlc API
+* [Linked Data fragments](https://linkeddatafragments.org/) Query the Web of data on Web-scale by moving intelligence from servers to clients.
