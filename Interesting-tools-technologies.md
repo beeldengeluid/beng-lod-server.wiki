@@ -1,4 +1,6 @@
 ## Triple stores
+* [ClioPatria](https://cliopatria.swi-prolog.org/home), the SWI-Prolog RDF toolkit.
+* [Apache Jena](https://jena.apache.org/) A free and open source Java framework for building Semantic Web and Linked Data applications.
 
 ## Content enrichment
 * NER
