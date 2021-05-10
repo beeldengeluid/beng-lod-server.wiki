@@ -17,7 +17,7 @@
 * [rdflib-jsonld](https://pypi.org/project/rdflib-jsonld/) plugin for managing JSON-LD in Python
 
 ## Content negotiation
-* [Content negotiation by profile](https://www.w3.org/TR/dx-prof-conneg/)
+* [Content negotiation by profile](https://www.w3.org/TR/dx-prof-conneg/) describes how Internet clients may negotiate for content provided by servers based on data profiles.
 
 ## RDF
 * [RDF Raptor library](https://librdf.org/raptor/)
