@@ -174,3 +174,6 @@ These datasets are provided with a URI that is issues on the data.beeldengeluid.
 ## OpenAPI specification
 When the datasets endpoint are available on the beng-lod server, the Open API specification will provide a UI that enables to try out the endpoints.
 [[Images/open_data_lab.png]]
+
+Note: the GTAA is published under the namespcae http://data.beeldengeluid.nl/gtaa/{concept notation}|{conceptscheme name}. In the beng-lod-server we have added a wrapper around the current publication, making it possible to get proper RDF in anty serialization. After the current thesaurus project has finished, we will be able to refer to the new open interface to the GTAA, also under the data.beeldengeluid.nl domain. It is wise to communicate with the development team about this, so that we have mutual understanding and a better outcome.
+To be discussed: The ID for catalogue resources is currently an internal item ID prefixed with the path ```/resource/{daan_type}/{daan_id}```. It is probably better to standardize ono the path ```/id/{daan_type}/{daan_id}```, so that we get identifiers like ```http://data.beeldengeluid.nl/id/program/2101608170159135731```
