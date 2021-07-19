@@ -15,5 +15,29 @@ So, the intitial dataset is http://data.beeldengeluid.nl/id/datacatalog/001, pro
 How we want to structure our data catalogs is open for discussion. Do we want all open beelden sets to be in a data catalog? Do we want all our dataset on Wikimedia in a separate data catalog? Else?
 
 
+One thing that we need to know about the data catalog is the structure within the datasets. We follow NDE requirements that state that a dataset contains at least one (validated) distribution. Here is an example of a distribution (called DataDownload) from the dataset 'Radio Herrijzend Nederland' in JSON-LD serialization, following the schema.org vocabulary:
+```
+    {
+      "@id": "http://data.beeldengeluid.nl/id/datadownload/0006",
+      "@type": "https://schema.org/DataDownload",
+      "https://schema.org/contentUrl": {
+        "@id": "https://soundcloud.com/beeldengeluid/sets/radio-herrijzend-nederland"
+      },
+      "https://schema.org/encodingFormat": "audio/wav",
+      "https://schema.org/inLanguage": "nl-NL",
+      "https://schema.org/license": {
+        "@id": "http://creativecommons.org/publicdomain/mark/1.0/deed.nl"
+      },
+      "https://schema.org/name": {
+        "@language": "nl",
+        "@value": "Radio uitzendingen van Radio Herrijzend Nederland van Beeld en Geluid op Soundcloud"
+      },
+      "https://schema.org/usageInfo": {
+        "@id": "https://developers.soundcloud.com/docs/api/guide"
+      }
+    },
+```
+These datasets are provided with a URI that is issues on the data.beeldengeluid.nl domain. This domain is under our control, so we can control what we publish and how we manage the domain.
+
 
 
