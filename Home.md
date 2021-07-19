@@ -8,4 +8,4 @@ The content of the program is NOT made available via linked data. If it is avail
 
 This LOD server transforms the JSON data about our archive assets into RDF representations, each accessible online via its unique identifier. We can also load the RDF created in this way into a triple store, a special database for RDF data. This allows us to search and visualise the data. This potentially gives us possibilities that are not currently available in DAAN or the Media Suite, part of our work will be to discover these new opportunities.
 
-The beng-lod-server not also provides information about the open datasets that NISV is publishing. These datasets are part of a data catalog that is described in another wiki page.
+The beng-lod-server not also provides information about the open datasets that NISV is publishing. These datasets are part of an [open data catalog](https://github.com/beeldengeluid/beng-lod-server/wiki/Open-Data-Catalog).
