@@ -1,11 +1,12 @@
+## Introduction
 The Netherlands Institute for Sound and Vision is publishing datasets within several initiatives and projects. For example, within the [project WO2 Open Data Depot](https://www.oorlogsbronnen.nl/nieuws/project-wo2-open-data-depot), NISV published Films from the NSB Filmservice. These were acquired by the Dutch government earlier and are part of the NISV catalogue. The dataset is legally Public Domain mark video material. It is published to show how the NSB published propagandafilms during the WO2 years.
 
 Some of the information about these open datasets is collected within several web pages, like [Sound and Vision LABS](https://labs.beeldengeluid.nl/datasets#index), but the datasets as entities on the web were not yet published in a common description. 
 
-### Requirement Datasets
+## Requirement Datasets
 The datasets that the beng-lod-server now publishes are grouped in a [DataCatalog](https://schema.org/DataCatalog), a class that is described in the schema.org vocabulary. We follow the [requirements for datasets](https://netwerk-digitaal-erfgoed.github.io/requirements-datasets/) as specified by the Dutch Heritage Network (NDE).
 
-### Dataset spreadsheet
+## Dataset spreadsheet
 As part of the work we do to publish our Media Catalogue in LOD, we created a workflow that enables product owners (like Jesse) and data managers (like Dimitra) to edit a Google spreadsheet. Any open dataset that is published can be added and desribed here, using simple tabular formatted data entry. This document is read by a [client program](https://github.com/beeldengeluid/beng-lod-server/blob/%2313_publish_jsonld_datasets/src/util/DatasetSheetImporter.py) that imports the data from the spreadsheet and converts it to RDF.
 The RDF is written to a Turtle file that is used as the basis for publishing datasets in the beng-lod-server.
 We do have introduce restrictive rules to editing the spreadsheet, in order to make it possible that the spreadsheet is processed automatically the way we want it. 
