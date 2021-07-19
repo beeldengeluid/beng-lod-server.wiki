@@ -31,6 +31,6 @@ A transition from existing systems and data formats to a knowledge graph is not 
 | DAAN data | Status |
 | --- | --- |
 | DAAN2LOD server (wrapper around the DAAN infrastructure) | In progress |
-| DAAN catalogue data loaded in a named graph | Todo |
-| All thesauri data from OpenSKOS loaded in a named graph | Todo |
-| Attach the SPARQL endpoint to the Clariah API | Todo |
+| DAAN catalogue data loaded in a named graph | In progress |
+| All thesauri data from OpenSKOS loaded in a named graph | In progress |
+| Attach the SPARQL endpoint to the Clariah API | In progress |
