@@ -47,7 +47,9 @@ These datasets are provided with a URI that is issues on the data.beeldengeluid.
 
 | Required properties | Description |
 | --- | --- |
-| contentUrl | One of the things that are required is a property called 'contentUrl' that is a reference to an online URL that enables users to get the actual content. |
+| name | name describing the data download |
+| encodingFormat | the mime_type for the data download | 
+| contentUrl | a reference to an online URL that enables users to get the actual content. |
 | usageInfo | When the contentUrl provides a service that has a non-standard API than documentation is needed and this property leads the user to the right place. | 
 
 **To be discussed:**
