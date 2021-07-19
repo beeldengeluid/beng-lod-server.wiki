@@ -30,7 +30,7 @@ A transition from existing systems and data formats to a knowledge graph is not 
 | All thesauri data from OpenSKOS loaded in a named graph | In progress |
 | Attach the SPARQL endpoint to the Clariah API | In progress |
 
-# Older work
+### Older work
 | iMMix data | Status |
 | --- | --- |
 | beng-lod server (wrapper around the iMMix data) | Ready |
