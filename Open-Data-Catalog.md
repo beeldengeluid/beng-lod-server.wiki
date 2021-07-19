@@ -1,16 +1,28 @@
-This page describes the work on the Publishing of open datasets at NISV. 
+The Netherlands Institute for Sound and Vision is publishing datasets within several initiatives and projects. For example, within the [project WO2 Open Data Depot](https://www.oorlogsbronnen.nl/nieuws/project-wo2-open-data-depot), NISV published Films from the NSB Filmservice. These were acquired by the Dutch government earlier and are part of the NISV catalogue. The dataset is legally Public Domain mark video material. It is published to show how the NSB published propagandafilms during the WO2 years.
 
-### Dataset spreadsheet
-As part of the work we do to publish our Media Catalogue in LOD, we created a workflow that enables product owners (like Jesse) and data managers (like Dimitra) to edit a Google spreadsheet. This document is read by a [client program](https://github.com/beeldengeluid/beng-lod-server/blob/%2313_publish_jsonld_datasets/src/util/DatasetSheetImporter.py) that imports the data from the spreadsheet and converts it to RDF.
-The RDF is written to a Turtle file that is used as the basis for publishing datasets in the beng-lod-server.
+Some of the information about these open datasets is collected within several web pages, like [Sound and Vision LABS](https://labs.beeldengeluid.nl/datasets#index), but the datasets as entities on the web were not yet published in a common description. 
 
 ### Requirement Datasets
-We follow the [requirements for datasets](https://netwerk-digitaal-erfgoed.github.io/requirements-datasets/) as specified by the Dutch Heritage Network (NDE).
+The datasets that the beng-lod-server now publishes are grouped in a [DataCatalog](https://schema.org/DataCatalog), a class that is described in the schema.org vocabulary. We follow the [requirements for datasets](https://netwerk-digitaal-erfgoed.github.io/requirements-datasets/) as specified by the Dutch Heritage Network (NDE).
 
-### Open Datasets 
-The Netherlands Institute for Sound and Vision is publishing datasets within several initiatives and projects. For example, within the [project WO2 Open Data Depot](https://www.oorlogsbronnen.nl/nieuws/project-wo2-open-data-depot), NISV published Films from the NSB Filmservice. These were acquired by the Dutch government and are currently legally Public Domain mark video material. It is published to show how the NSB published propagandafilms during the WO2 years.
-
-Some of the information about these open datasets is collected within several web pages, like [Sound and Vision LABS](https://labs.beeldengeluid.nl/datasets#index), but the datasets as entities on the web were not yet published in a common description. The datasets that the beng-lod-server now published are grouped in a [DataCatalog](https://schema.org/DataCatalog), a class that is described in the schema.org ontology. 
+### Dataset spreadsheet
+As part of the work we do to publish our Media Catalogue in LOD, we created a workflow that enables product owners (like Jesse) and data managers (like Dimitra) to edit a Google spreadsheet. Any open dataset that is published can be added and desribed here, using simple tabular formatted data entry. This document is read by a [client program](https://github.com/beeldengeluid/beng-lod-server/blob/%2313_publish_jsonld_datasets/src/util/DatasetSheetImporter.py) that imports the data from the spreadsheet and converts it to RDF.
+The RDF is written to a Turtle file that is used as the basis for publishing datasets in the beng-lod-server.
+We do have introduce restrictive rules to editing the spreadsheet, in order to make it possible that the spreadsheet is processed automatically the way we want it. 
+* First, to disambiguate at data entrance, we had to introduce a separate worksheet for every type of information (DataCatalog, Dataset, DataDownload, Organization). This is needed, because some of the types have identical names for their properties, like 'name' or '@id'. 
+* names, alternateName and description are descriptive fields that can contain free formatted text. Multiple lines per cell are allowed. Each line will be processed as separate triple in the data catalog. Also, a language attribute will be attached. The line needs to end with '@en' or '@de' if the describing text is in a certain language. If no language is added, the default tag will be '@nl'. An example is a description field contianing: ```Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision.@en``` This line will end up as a triple in the data catalog like this: 
+```      
+      "https://schema.org/description": {
+        "@language": "en",
+        "@value": "Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision."
+      },
+```
+This example is provided in [JSON-LD](https://json-ld.org/). Another popular format is [Turtle](https://www.w3.org/TR/turtle/), a W3C recommendation, what will result in the same snippet of the property as:
+```
+    schema:description "Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision."@en ;
+```
+* One more thing that is needed to link the Distribution (or DataDownload) and the Dataset in the spreadsheet together, is that the DataDownload needs an @id that is a proper URI. earlier, some text strings were used, like 'europeana_soundcloud' or whatever, but this way it is not possible to automatically generate RDF. Summarizing, the DataDownload needs a URI that follows this pattern:
+```http://data.beeldengeluid.nl/id/datadowload/{4-digit-zero-padded-number}```
 
 ## Data Catalog
 While working on the conversion of the Dataset Spreadsheet to proper schema.org Datasets, awareness arose that we have actually multiple datacatalogs at NISV. Some of the public domain datasets are published on the platform 'Open Beelden'. Some of these datasets are also published via other routes on other platforms, like EUScreen or Wikimedia. Therefor, it seems reasonable to not only group our datasets in one datacatalog 'Sound and Vision', but differentiate in the platforms that contain multiple datasets.
