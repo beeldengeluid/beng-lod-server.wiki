@@ -7,12 +7,11 @@ We currently use Cliopatria for our production system:
 
 [Cliopatria triple store](http://zorin.beeldengeluid.nl:3020/browse/list_graphs) Data for entire archive (last iMMIx version from the 'old' OAI-PMH connection).
 
+Both endpoints can only be reached once the NISV VPN network connection is established. 
 
-We have also experimented with Virtuoso:
-
-[Virtuoso triple store](http://zorin.beeldengeluid.nl:8899/sparql) Not in active use due to performance issues in loading
+We have also experimented with Virtuoso triple store: Not in active use due to performance issues in loading data using SPARQL 1.1 Update.
 
 
-We also use HDT for providing SPARQL services on the catalogue metadata:
-[SPARQL HDT](https://data.rdlabs.beeldengeluid.nl/sparql/)
+We also tried [HDT](https://www.rdfhdt.org/) and [rdflib-hdt](https://pypi.org/project/rdflib-hdt/) for providing SPARQL services on the catalogue metadata, but that was not to our satisfaction. The query facility seemed to be limited to singel triple patterns, and therefore were not useful for our use cases. We do need to investigate this further. Maybe [Comunica](https://comunica.dev/docs/query/advanced/hdt/) is providing better functionality.
+
 
