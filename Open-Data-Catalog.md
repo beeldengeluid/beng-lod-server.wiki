@@ -21,7 +21,7 @@ This example is provided in [JSON-LD](https://json-ld.org/). Another popular for
 ```
     schema:description "Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision."@en ;
 ```
-* One more thing that is needed to link the Distribution (or DataDownload) and the Dataset in the spreadsheet together, is that the DataDownload needs an @id that is a proper URI. earlier, some text strings were used, like 'europeana_soundcloud' or whatever, but this way it is not possible to automatically generate RDF. Summarizing, the DataDownload needs a URI that follows this pattern:
+* One more thing that is needed to link the Distribution (or DataDownload) and the Dataset in the spreadsheet together, is that the DataDownload needs an @id that is a proper URI. Earlier, some text strings were used, like 'europeana_soundcloud' or whatever, but this way it is not possible to automatically generate RDF. Summarizing, the DataDownload needs a URI that follows this pattern:
 ```http://data.beeldengeluid.nl/id/datadowload/{4-digit-zero-padded-number}```
 
 ## Dataset
@@ -93,8 +93,9 @@ Another example (JSON-LD) formatted:
 While working on the conversion of the Dataset Spreadsheet to proper schema.org Datasets, awareness arose that we have actually multiple datacatalogs at NISV. Some of the public domain datasets are published on the platform 'Open Beelden'. Some of these datasets are also published via other routes on other platforms, like EUScreen or Wikimedia. Therefor, it seems reasonable to not only group our datasets in one datacatalog 'Sound and Vision', but differentiate in the platforms that contain multiple datasets.
 So, the intitial dataset is http://data.beeldengeluid.nl/id/datacatalog/001, providing *all* our open datasets. But, as future use cases might require, we also foresee (and publish) a data catalog 'Soundcloud', grouping datasets that are published on the [platform 'Soundcloud'](https://soundcloud.com/beeldengeluid). This way, we have a [data catalog that contains only soundcloud datasets](http://data.beeldengeluid.nl/id/datacatalog/002), that are also part of the general data catalog, containing not only soundcloud, but everything. 
 
-* Example data catalog:
-```    {
+* Example data catalog published at <http://data.beeldengeluid.nl/id/datacatalog/002>:
+```
+    {
       "@id": "http://data.beeldengeluid.nl/id/datacatalog/002",
       "@type": "https://schema.org/DataCatalog",
       "https://schema.org/dataset": [
@@ -110,6 +111,19 @@ So, the intitial dataset is http://data.beeldengeluid.nl/id/datacatalog/001, pro
         {
           "@id": "http://data.beeldengeluid.nl/id/dataset/0006"
         }
+      ],
+      "https://schema.org/description": {
+        "@language": "nl",
+        "@value": "Collecties beschikbaar gesteld onder een open licentie op Soundcloud"
+      },
+      "https://schema.org/name": {
+        "@language": "nl",
+        "@value": "Beeld en Geluid op Soundcloud"
+      },
+      "https://schema.org/publisher": {
+        "@id": "https://www.beeldengeluid.nl"
+      }
+    },
 ```
 
 | Required properties | Description |
