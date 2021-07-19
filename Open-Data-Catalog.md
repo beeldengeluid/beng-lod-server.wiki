@@ -8,7 +8,7 @@ The RDF is written to a Turtle file that is used as the basis for publishing dat
 We follow the [requirements for datasets](https://netwerk-digitaal-erfgoed.github.io/requirements-datasets/) as specified by the Dutch Heritage Network (NDE).
 
 ### Open Datasets 
-The Netherlands Institute for Sound and Vision is publishing datasets within several initiatives and projects. For example, within the [project WO2 Open Data Depot](https://www.oorlogsbronnen.nl/nieuws/project-wo2-open-data-depot), NISV published Films from the NSB Filmservice. These will were acquired by the Dutch government and are currently legally Public Domain mark video material. It is published to show how the NSB published propagandafilms during the WO2 years.
+The Netherlands Institute for Sound and Vision is publishing datasets within several initiatives and projects. For example, within the [project WO2 Open Data Depot](https://www.oorlogsbronnen.nl/nieuws/project-wo2-open-data-depot), NISV published Films from the NSB Filmservice. These were acquired by the Dutch government and are currently legally Public Domain mark video material. It is published to show how the NSB published propagandafilms during the WO2 years.
 
 Some of the information about these open datasets is collected within several web pages, like [Sound and Vision LABS](https://labs.beeldengeluid.nl/datasets#index), but the datasets as entities on the web were not yet published in a common description. The datasets that the beng-lod-server now published are grouped in a [DataCatalog](https://schema.org/DataCatalog), a class that is described in the schema.org ontology. 
 
@@ -43,9 +43,13 @@ One thing that we need to know about the data catalog is the structure within th
 ```
 These datasets are provided with a URI that is issues on the data.beeldengeluid.nl domain. This domain is under our control, so we can control what we publish and how we manage the domain.
 
-### contentUrl
-One of the things that are required is a property called 'contentUrl' that is a reference to an online URL that enables users to get the actual content. Now one thing that needs to be cleared is what we do with cases where we do get the data itself (the audio/video), but not the metadata. Usually, it is the other way around: a service is providing metadata and the metadata contains a download URL for the audio/video data itself.
+## Distribution
 
+| Required properties | Description |
+| --- | --- |
+| contentUrl | One of the things that are required is a property called 'contentUrl' that is a reference to an online URL that enables users to get the actual content. |
+| usageInfo | When the contentUrl provides a service that has a non-standard API than documentation is needed and this property leads the user to the right place. | 
 
-
+**To be discussed:**
+* Now what to do with cases where the contentUrl gives us the data itself (the audio/video), but not the metadata. Usually, it is the other way around: a service is providing metadata and the metadata contains a download URL for the audio/video data itself (like OAI-PMH providing Dublin Core formatted data).
 
