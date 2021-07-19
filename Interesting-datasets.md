@@ -1,3 +1,6 @@
+This is about datasets that are close to our own or relevant for linking. There is another page describing the datasets we publish ourselves, so that others can link to us.
+
+
 * Wikidata
 * Clariah 
   * http://www.datalegend.net/
