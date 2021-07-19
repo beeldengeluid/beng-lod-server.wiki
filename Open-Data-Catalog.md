@@ -12,14 +12,41 @@ The Netherlands Institute for Sound and Vision is publishing datasets within sev
 
 Some of the information about these open datasets is collected within several web pages, like [Sound and Vision LABS](https://labs.beeldengeluid.nl/datasets#index), but the datasets as entities on the web were not yet published in a common description. The datasets that the beng-lod-server now published are grouped in a [DataCatalog](https://schema.org/DataCatalog), a class that is described in the schema.org ontology. 
 
-### Data Catalogs
-While working on the conversion of the Dataset Spreadsheet to proper schema.org Datasets, awareness arose that we have actually multiple datacatalogs at NISV. Some of the publica domain datasets are published on the platform 'Open Beelden'. Some of these datasets are also published via other routes on other platforms, like EUScreen or Wikimedia. There, it seems reasonable to not only group our datasets in one datacatalog 'Sound and Vision', but differentiate in the platforms that contain multiple datasets.
+## Data Catalog
+While working on the conversion of the Dataset Spreadsheet to proper schema.org Datasets, awareness arose that we have actually multiple datacatalogs at NISV. Some of the public domain datasets are published on the platform 'Open Beelden'. Some of these datasets are also published via other routes on other platforms, like EUScreen or Wikimedia. Therefor, it seems reasonable to not only group our datasets in one datacatalog 'Sound and Vision', but differentiate in the platforms that contain multiple datasets.
 So, the intitial dataset is http://data.beeldengeluid.nl/id/datacatalog/001, providing *all* our open datasets. But, as future use cases might require, we also foresee (and publish) a data catalog 'Soundcloud', grouping datasets that are published on the [platform 'Soundcloud'](https://soundcloud.com/beeldengeluid). This way, we have a [data catalog that contains only soundcloud datasets](http://data.beeldengeluid.nl/id/datacatalog/002), that are also part of the general data catalog, containing not only soundcloud, but everything. 
 
-How we want to structure our data catalogs is open for discussion. Do we want all open beelden sets to be in a data catalog? Do we want all our dataset on Wikimedia in a separate data catalog? Else?
+* Example data catalog:
+```    {
+      "@id": "http://data.beeldengeluid.nl/id/datacatalog/002",
+      "@type": "https://schema.org/DataCatalog",
+      "https://schema.org/dataset": [
+        {
+          "@id": "http://data.beeldengeluid.nl/id/dataset/0007"
+        },
+        {
+          "@id": "http://data.beeldengeluid.nl/id/dataset/0005"
+        },
+        {
+          "@id": "http://data.beeldengeluid.nl/id/dataset/0004"
+        },
+        {
+          "@id": "http://data.beeldengeluid.nl/id/dataset/0006"
+        }
+```
 
-### Distribution
-One thing that we need to know about the data catalog is the structure within the datasets. We follow NDE requirements that state that a dataset contains at least one (validated) distribution. Here is an example of a distribution (called DataDownload) from the dataset 'Radio Herrijzend Nederland' in JSON-LD serialization, following the schema.org vocabulary:
+| Required properties | Description |
+| --- | --- |
+| @id | the identifier for the data catalog. If this HTTP URI is derferenced, the data for the catalog is returned. |
+| name | a short title for the data catalog | 
+| description | A description of what is in the dataset |
+| publisher | AN identifier for the person or organisation responsible for publication. In our case we use the Homepage as the HTTP URI |
+
+**To be discussed:** How do we want to structure our data catalogs? Do we want all open beelden sets to be in a data catalog? Do we want all our dataset on Wikimedia in a separate data catalog? Else?
+
+## Distribution
+One thing that we need to know about the data catalog is the structure within the datasets. We follow NDE requirements that state that a dataset contains at least one (validated) distribution. 
+* Here is an example of a distribution (called DataDownload) from the dataset 'Radio Herrijzend Nederland' in JSON-LD serialization, following the schema.org vocabulary:
 ```
     {
       "@id": "http://data.beeldengeluid.nl/id/datadownload/0006",
@@ -42,8 +69,6 @@ One thing that we need to know about the data catalog is the structure within th
     },
 ```
 These datasets are provided with a URI that is issues on the data.beeldengeluid.nl domain. This domain is under our control, so we can control what we publish and how we manage the domain.
-
-## Distribution
 
 | Required properties | Description |
 | --- | --- |
