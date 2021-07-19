@@ -157,3 +157,5 @@ These datasets are provided with a URI that is issues on the data.beeldengeluid.
 **To be discussed:**
 * Now what to do with cases where the contentUrl gives us the data itself (the audio/video), but not the metadata. Usually, it is the other way around: a service is providing metadata and the metadata contains a download URL for the audio/video data itself (like OAI-PMH providing Dublin Core formatted data).
 
+## OpenAPI specification
+When the datasets endpoint are available on the beng-lod server, the Open API specification will provide a UI that enables to try out the endpoints.
