@@ -159,3 +159,4 @@ These datasets are provided with a URI that is issues on the data.beeldengeluid.
 
 ## OpenAPI specification
 When the datasets endpoint are available on the beng-lod server, the Open API specification will provide a UI that enables to try out the endpoints.
+[[Images/open_data_lab.png]]
