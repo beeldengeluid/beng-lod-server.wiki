@@ -10,7 +10,7 @@ As part of the work we do to publish our Media Catalogue in LOD, we created a wo
 The RDF is written to a Turtle file that is used as the basis for publishing datasets in the beng-lod-server.
 We do have introduce restrictive rules to editing the spreadsheet, in order to make it possible that the spreadsheet is processed automatically the way we want it. 
 * First, to disambiguate at data entrance, we had to introduce a separate worksheet for every type of information (DataCatalog, Dataset, DataDownload, Organization). This is needed, because some of the types have identical names for their properties, like 'name' or '@id'. 
-* names, alternateName and description are descriptive fields that can contain free formatted text. Multiple lines per cell are allowed. Each line will be processed as separate triple in the data catalog. Also, a language attribute will be attached. The line needs to end with '@en' or '@de' if the describing text is in a certain language. If no language is added, the default tag will be '@nl'. An example is a description field contianing: ```Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision.@en``` This line will end up as a triple in the data catalog like this: 
+* names, alternateName and description are descriptive fields that can contain free formatted text. Multiple lines per cell are allowed. Each line will be processed as separate triple in the data catalog. Also, a language attribute will be attached. The line needs to end with '@en' or '@de' if the describing text is in a certain language. If no language is added, the default tag will be '@nl'. An example is a description field containing: ```Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision.@en``` This line will end up as a triple in the data catalog like this: 
 ```      
       "https://schema.org/description": {
         "@language": "en",
@@ -23,6 +23,71 @@ This example is provided in [JSON-LD](https://json-ld.org/). Another popular for
 ```
 * One more thing that is needed to link the Distribution (or DataDownload) and the Dataset in the spreadsheet together, is that the DataDownload needs an @id that is a proper URI. earlier, some text strings were used, like 'europeana_soundcloud' or whatever, but this way it is not possible to automatically generate RDF. Summarizing, the DataDownload needs a URI that follows this pattern:
 ```http://data.beeldengeluid.nl/id/datadowload/{4-digit-zero-padded-number}```
+
+## Dataset
+So, in the previous paragraph we spoke about preparing information or metadata on datasets to publish the dataset. We use the recommended class [https://schema.org/Dataset](https://schema.org/Dataset) to describe the dataset and its properties. We created a spreadsheet that contained the required properties for publication and we introduced some 'soft' constraints on the spreadsheet. We only have to list the properties here and show an example of a Dataset (Turtle formatted):
+```
+<http://data.beeldengeluid.nl/id/dataset/0001> a schema:Dataset ;
+    schema:creator <https://www.beeldengeluid.nl> ;
+    schema:description "Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision."@en ;
+    schema:distribution <http://data.beeldengeluid.nl/id/datadownload/0001>,
+        <http://data.beeldengeluid.nl/id/datadownload/0002> ;
+    schema:inLanguage "nl-NL" ;
+    schema:includedInDataCatalog <http://data.beeldengeluid.nl/id/datacatalog/001> ;
+    schema:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    schema:mainEntityOfPage <https://www.beeldengeluid.nl/collectie> ;
+    schema:name "Beeld en Geluid catalogus"@nl ;
+    schema:publisher <https://www.beeldengeluid.nl> .
+```
+Another example (JSON-LD) formatted:
+```
+    {
+      "@id": "http://data.beeldengeluid.nl/id/dataset/0001",
+      "@type": "https://schema.org/Dataset",
+      "https://schema.org/creator": {
+        "@id": "https://www.beeldengeluid.nl"
+      },
+      "https://schema.org/description": {
+        "@language": "en",
+        "@value": "Metadata for the catalogue objects that are provided by Netherlands Institue for Sound and Vision."
+      },
+      "https://schema.org/distribution": [
+        {
+          "@id": "http://data.beeldengeluid.nl/id/datadownload/0001"
+        },
+        {
+          "@id": "http://data.beeldengeluid.nl/id/datadownload/0002"
+        }
+      ],
+      "https://schema.org/inLanguage": "nl-NL",
+      "https://schema.org/includedInDataCatalog": {
+        "@id": "http://data.beeldengeluid.nl/id/datacatalog/001"
+      },
+      "https://schema.org/license": {
+        "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "https://schema.org/mainEntityOfPage": {
+        "@id": "https://www.beeldengeluid.nl/collectie"
+      },
+      "https://schema.org/name": {
+        "@language": "nl",
+        "@value": "Beeld en Geluid catalogus"
+      },
+      "https://schema.org/publisher": {
+        "@id": "https://www.beeldengeluid.nl"
+      }
+    },
+```
+
+| Required properties | Description |
+| --- | --- |
+| @id | the identifier for the data catalog. If this HTTP URI is derferenced, the data for the catalog is returned. |
+| name | a short title for the data catalog | 
+| description | A description of what is in the dataset |
+| license | Necessary property to make public under which license the dataset is published. |
+| distribution | at least one proper distribution (or datadownload) is needed |
+| publisher | An identifier for the person or organisation responsible for publication. In our case we use the Homepage as the HTTP URI |
+
 
 ## Data Catalog
 While working on the conversion of the Dataset Spreadsheet to proper schema.org Datasets, awareness arose that we have actually multiple datacatalogs at NISV. Some of the public domain datasets are published on the platform 'Open Beelden'. Some of these datasets are also published via other routes on other platforms, like EUScreen or Wikimedia. Therefor, it seems reasonable to not only group our datasets in one datacatalog 'Sound and Vision', but differentiate in the platforms that contain multiple datasets.
