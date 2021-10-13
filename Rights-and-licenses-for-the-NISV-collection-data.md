@@ -5,11 +5,11 @@ For online digital heritage there are guidelines to publish items including the 
 Even more, there are several [Creative Commons licences](https://creativecommons.nl/uitleg/) available that creators of creative works can use to permit users several ways of (re-)use of published content. 
 
 # DAAN Statuses explained (in Dutch)
-| DAAN Status| Definition |
-|:-------------: |:-------------: |
-| License free | De waarde 'License Free' geeft de mogelijkheid om zonder tussenkomst van Beeld en Geluid direct materiaal te bestellen en te downloaden. |
-| Blocked | De waarde 'Blocked' leidt ertoe dat het materiaal niet besteld kan worden. |
-| License check | Bij de waarde 'Licence check' wordt een geautomatiseerde controle uitgevoerd waarbij bepaalde gebruikers (van een pool, of eigen materiaal) zonder tussenkomst van Beeld en Geluid het materiaal kunt bestellen en downloaden. | 
-| Required license | Bij de waarde 'Required license' moet er altijd een licentie worden verkregen, ook voor eigen materiaal en door interne gebruikers. |
-| Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload. |
+DAAN Status| Definition
+------------- | -------------
+License free | De waarde 'License Free' geeft de mogelijkheid om zonder tussenkomst van Beeld en Geluid direct materiaal te bestellen en te downloaden.
+Blocked | De waarde 'Blocked' leidt ertoe dat het materiaal niet besteld kan worden.
+License check | Bij de waarde 'Licence check' wordt een geautomatiseerde controle uitgevoerd waarbij bepaalde gebruikers (van een pool, of eigen materiaal) zonder tussenkomst van Beeld en Geluid het materiaal kunt bestellen en downloaden.
+Required license | Bij de waarde 'Required license' moet er altijd een licentie worden verkregen, ook voor eigen materiaal en door interne gebruikers.
+Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload.
 #
