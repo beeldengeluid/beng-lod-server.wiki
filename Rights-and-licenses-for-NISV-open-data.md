@@ -27,7 +27,9 @@ DAAN label | Data flex store | Definitie
 ------ | ---------- | ---------
 Collection groups | nisv.collectionsgroup.collectionsgroup.dir | Zeer grove indeling van de catalogus, bedoeld ter ondersteuning bij het zoeken op de portal. Op basis van business rules wordt de juist Collection Groups toegekend bij automatische instroom RTV. Op de MPP kan de Collection Group gebruikt worden als ingang. Het is een bewuste keuze geweest om het aantal klein te houden. Op dit moment zijn er 7 in gebruik (Commerciële omroepen, Publieke omroepen, Regionale omroepen, Beeld en Geluid, Handelsplaten, Overige en Tweede Kamer). Er is verder er geen andere logica dan ‘zoekingang’ gebouwd op dit veld.
 
-For items with the values: Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten => In Copyright
-An item that has the value 'Tweede Kamer' for this field is also In Copyright (Staat de Nederlanden is owner), but it has specific license conditions that can be found [here](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
-Items with 'Beeld en Geluid' or 'Overige' => Copyright Not Evaluated?
+Collection group | License
+---- | ----
+Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | In Copyright
+'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but it has specific license conditions that can be found [here](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
+'Beeld en Geluid' or 'Overige' | Copyright Not Evaluated?
 
