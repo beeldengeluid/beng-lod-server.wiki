@@ -15,3 +15,7 @@ Required license | Bij de waarde 'Required license' moet er altijd een licentie 
 Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload.
 
 ### Mapping of DAAN metadata to licenses
+
+DAAN label | Data Flex store field | Values
+---------- | --------------------- | ------
+Asset Rights: License | nisv.rightslicenseterms | License free, Blocked, License check, Required license, Orphan status
