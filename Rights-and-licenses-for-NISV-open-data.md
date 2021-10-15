@@ -4,7 +4,13 @@ This page is dedicated to describe the way rights are stored within DAAN and the
 For online digital heritage there are guidelines to publish items including the rights status: [rightsstatements.org](https://rightsstatements.org/en/)
 Even more, there are several [Creative Commons licences](https://creativecommons.nl/uitleg/) available that creators of creative works can use to permit users several ways of (re-)use of published content. 
 
-### DAAN Statuses explained (in Dutch)
+### Primary DAAN metadata field for determining licenses
+
+DAAN label | Data Flex store | Definitie 
+---------- | ---------------- | ------ 
+Asset Rights: License | nisv.rightslicense | Dit veld wordt gebruikt om het verloop van het licentieproces te bepalen.
+
+For each asset this field has a status value that indicates what type of license is appropriate for the user.
 
 Status | Definition
 ------------- | -------------
@@ -14,8 +20,10 @@ License check | Bij de waarde 'Licence check' wordt een geautomatiseerde control
 Required license | Bij de waarde 'Required license' moet er altijd een licentie worden verkregen, ook voor eigen materiaal en door interne gebruikers.
 Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload.
 
-### Mapping of DAAN metadata to licenses
+### Additional field indicating copyright
+DAAN label | Data flex store | Definitie
+------ | ---------- | ---------
+Collection groups | nisv.collectionsgroup.collectionsgroup.dir | Zeer grove indeling van de catalogus, bedoeld ter ondersteuning bij het zoeken op de portal. Op basis van business rules wordt de juist Collection Groups toegekend bij automatische instroom RTV. Op de MPP kan de Collection Group gebruikt worden als ingang. Het is een bewuste keuze geweest om het aantal klein te houden. Op dit moment zijn er 7 in gebruik (Commerciële omroepen, Publieke omroepen, Regionale omroepen, Beeld en Geluid, Handelsplaten, Overige en Tweede Kamer). Er is verder er geen andere logica dan ‘zoekingang’ gebouwd op dit veld.
 
-DAAN label | Data Flex store field | Status
----------- | --------------------- | ------
-Asset Rights: License | nisv.rightslicense | License free, Blocked, License check, Required license, Orphan status
+
+
