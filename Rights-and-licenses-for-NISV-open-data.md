@@ -6,7 +6,7 @@ Even more, there are several [Creative Commons licences](https://creativecommons
 
 ### DAAN Statuses explained (in Dutch)
 
-DAAN Status | Definition
+Status | Definition
 ------------- | -------------
 License free | De waarde 'License Free' geeft de mogelijkheid om zonder tussenkomst van Beeld en Geluid direct materiaal te bestellen en te downloaden.
 Blocked | De waarde 'Blocked' leidt ertoe dat het materiaal niet besteld kan worden.
@@ -16,6 +16,6 @@ Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal dir
 
 ### Mapping of DAAN metadata to licenses
 
-DAAN label | Data Flex store field | Values
+DAAN label | Data Flex store field | Status
 ---------- | --------------------- | ------
-Asset Rights: License | nisv.rightslicenseterms | License free, Blocked, License check, Required license, Orphan status
+Asset Rights: License | nisv.rightslicense | License free, Blocked, License check, Required license, Orphan status
