@@ -37,6 +37,8 @@ License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http:
 ### Licenses for 'License required' status
 Status | Collection group | License
 ---------- | ---- | -------
+Required license | merendeel is in copyright. WM: voor alles van de omroepen en payload.nisv.iprcombined.resolved_value": "Required license" | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
+
 
 ### Licenses for 'Blocked' status
 No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
