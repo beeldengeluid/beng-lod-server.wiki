@@ -34,7 +34,7 @@ License check | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepe
 License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but there are [specific license conditions](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
 License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
 
-### Licenses for 'License required' status
+### Licenses for 'Required license' status
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | ---- | ---- | -------
 Required license | Required license | | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
