@@ -37,7 +37,7 @@ License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http:
 ### Licenses for 'License required' status
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | Collection group | License
 ---------- | ---- | ---- | ---- | -------
-Required license | Required license | | alles van de omtoepen | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
+Required license | Required license | | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 
 
 ### Licenses for 'Blocked' status
