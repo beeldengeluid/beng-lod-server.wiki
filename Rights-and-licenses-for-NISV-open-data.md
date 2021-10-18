@@ -48,3 +48,9 @@ Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [
 ### Licenses for 'Blocked' status
 No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
 
+### Licenses for 'Orphan status'
+NISV doesn't have any orphan works yet.
+
+### Licenses for 'License free' status
+
+
