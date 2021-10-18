@@ -38,7 +38,7 @@ License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http:
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | ---- | ---- | -------
 Required license | Required license | | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
-
+Required license | Public domain | Required license | | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
 
 ### Licenses for 'Blocked' status
 No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
