@@ -48,16 +48,18 @@ Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [
 ### Licenses for 'Blocked' status
 No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
 
-### Licenses for 'Orphan status'
+### Licenses for 'Released' status
+Items that have a status 'Released' will disappear in the near future. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licenseconditions**
+Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
+---------- | ---- | ---- | ---- | -------
+Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
+
+### Licenses for 'License free - Orphan status'
 NISV doesn't have any orphan works yet.
 
-### Licenses for 'License free' status
+### Licenses for 'License free - Released by rightsholder' status
 
-### Licenses for 'Released' status
-
-### Licenses for 'Released by rightsholder' status
-
-### Licenses for 'Public domain' status
+### Licenses for 'License free - Public domain' status
 Items that are in the public domain can still require a license, because of private or ethical restrictions. If there is no restriction, the license is Public Domain mark.
 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
