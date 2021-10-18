@@ -49,12 +49,12 @@ Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [
 No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
 
 ### Licenses for 'Released' status
-Items that have a status 'Released' will disappear in the near future. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Note that for the category 'Released' there is only one item that seems to have a chosen license in **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
+Items that have a status 'Released' will disappear in the near future. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | ---- | ---- | -------
 Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
 Released | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/vocab/InC-OW-EU/1.0/)
-Released | Released under license | Assessed, not blocked | | ???
+Released | Released under license | Assessed, not blocked | | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 
 
 ### Licenses for 'License free - Orphan status'
@@ -69,4 +69,3 @@ Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.
 ---------- | ---- | ---- | ---- | -------
 Public domain | Public domain | Required license | | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
 Public domain | Public domain | Assessed, not blocked | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
-
