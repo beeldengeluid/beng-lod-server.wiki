@@ -4,13 +4,16 @@ This page is dedicated to describe the way rights are stored within DAAN and the
 For online digital heritage there are guidelines to publish items including the rights status: [rightsstatements.org](https://rightsstatements.org/en/)
 Even more, there are several [Creative Commons licences](https://creativecommons.nl/uitleg/) available that creators of creative works can use to permit users several ways of (re-)use of published content. 
 
-### Primary DAAN metadata field for determining licenses
+### Primary DAAN metadata fields for determining licenses
 
 DAAN label | Data Flex store | Definitie 
 ---------- | ---------------- | ------ 
 Asset Rights: License | nisv.rightslicense | Dit veld wordt gebruikt om het verloop van het licentieproces te bepalen.
+IPR combined (IPR status) | nisv.iprcombined | Veld dat op basis van de waardes in het veld IPR Metadata 'IPR Terms for re-use' wordt berekend (o.b.v. rights matrix). De waarde in het veld  'IPR Status' is samen met het veld 'Ethical/Private combine' de bron voor de berekening van de waarde in het veld Asset rights License.
+Ethical/Private combined | nisv.ethicalprivatecombined | Veld dat op basis van de waardes in 'Ethical/Private tabel' wordt berekend (o.b.v. rights matrix). De waarde in het veld 'Ethical/Private combine' is samen met het veld 'IPR Status' de bron voor de berekening van de waarde in het veld Asset rights License.
+Collection groups | nisv.collectionsgroup.collectionsgroup.dir | Zeer grove indeling van de catalogus, bedoeld ter ondersteuning bij het zoeken op de portal. Op basis van business rules wordt de juist Collection Groups toegekend bij automatische instroom RTV. Op de MPP kan de Collection Group gebruikt worden als ingang. Het is een bewuste keuze geweest om het aantal klein te houden. Op dit moment zijn er 7 in gebruik (Commerciële omroepen, Publieke omroepen, Regionale omroepen, Beeld en Geluid, Handelsplaten, Overige en Tweede Kamer). Er is verder er geen andere logica dan ‘zoekingang’ gebouwd op dit veld.
 
-For each asset this field has a status value that indicates what type of license is appropriate for the user.
+For each asset the field **nisv.rightslicense** has a status value that indicates what type of license is appropriate for the user.
 
 Status | Definition
 ------------- | -------------
@@ -20,12 +23,10 @@ License check | Bij de waarde 'Licence check' wordt een geautomatiseerde control
 Required license | Bij de waarde 'Required license' moet er altijd een licentie worden verkregen, ook voor eigen materiaal en door interne gebruikers.
 Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload.
 
-### Additional field indicating copyright
-The status 'License check' gives an indication for further research whether the user needs a license. In itself this doesn't say anything about the copyright status of the work. For that, we can check an additional field that contains a rough categorization for the whole catalogue.
 
-DAAN label | Data flex store | Definitie
------- | ---------- | ---------
-Collection groups | nisv.collectionsgroup.collectionsgroup.dir | Zeer grove indeling van de catalogus, bedoeld ter ondersteuning bij het zoeken op de portal. Op basis van business rules wordt de juist Collection Groups toegekend bij automatische instroom RTV. Op de MPP kan de Collection Group gebruikt worden als ingang. Het is een bewuste keuze geweest om het aantal klein te houden. Op dit moment zijn er 7 in gebruik (Commerciële omroepen, Publieke omroepen, Regionale omroepen, Beeld en Geluid, Handelsplaten, Overige en Tweede Kamer). Er is verder er geen andere logica dan ‘zoekingang’ gebouwd op dit veld.
+### Additional field indicating copyright
+The status 'License check' gives an indication for further research whether the user needs a license. In itself this doesn't say anything about the copyright status of the work. For that, we can check an additional field 'Collections Group' that contains a rough categorization for the whole catalogue.
+
 
 ### Licenses for 'License check' status
 Status | nisv.collectionsgroup.collectionsgroup.dir | License
