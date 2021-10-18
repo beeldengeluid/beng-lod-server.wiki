@@ -30,6 +30,6 @@ Collection groups | nisv.collectionsgroup.collectionsgroup.dir | Zeer grove inde
 Status | Collection group | License
 ---------- | ---- | -------
 License check | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
-License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but it has specific license conditions that can be found [here](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
+License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but there are [specific license conditions](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
 License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
 
