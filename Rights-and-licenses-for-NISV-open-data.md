@@ -35,9 +35,9 @@ License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), b
 License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
 
 ### Licenses for 'License required' status
-Status | Collection group | License
----------- | ---- | -------
-Required license | merendeel is in copyright. WM: voor alles van de omroepen en payload.nisv.iprcombined.resolved_value": "Required license" | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
+Status | nisv.iprcombined | nisv.ethicalprivatecombined | Collection group | License
+---------- | ---- | ---- | ---- | -------
+Required license | Required license | | alles van de omtoepen | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 
 
 ### Licenses for 'Blocked' status
