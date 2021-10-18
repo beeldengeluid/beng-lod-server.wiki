@@ -53,4 +53,15 @@ NISV doesn't have any orphan works yet.
 
 ### Licenses for 'License free' status
 
+### Licenses for 'Released' status
+
+### Licenses for 'Released by rightsholder' status
+
+### Licenses for 'Public domain' status
+Items that are in the public domain can still require a license, because of private or ethical restrictions. If there is no restriction, the license is Public Domain mark.
+
+Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
+---------- | ---- | ---- | ---- | -------
+Public domain | Public domain | Required license | | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
+Public domain | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
 
