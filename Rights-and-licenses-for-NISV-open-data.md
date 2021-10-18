@@ -1,8 +1,11 @@
 This page is dedicated to describe the way rights are stored within DAAN and the mapping of this information to license URL's to be used on the web. Because the beng-lod servers aims to provide the collction items in an open data environment, we need to append license information about the items. For a user of the open data it is important to know with item based granularity whether the item is in copyright or published under a Creative Commons license. 
 
-### Rights and licenses for digital heritage
 For online digital heritage there are guidelines to publish items including the rights status: [rightsstatements.org](https://rightsstatements.org/en/)
 Even more, there are several [Creative Commons licences](https://creativecommons.nl/uitleg/) available that creators of creative works can use to permit users several ways of (re-)use of published content. 
+
+For DAAN collection system the available rights and license information is primarily collected to answer the question: Does the current user need a license or is the item blocked?
+
+The challenge for the open data lab is to map the collected license and rights information in DAAN to the online available licenses. Below is an attempt to bring some clear decisions and highlight the necessary fields needed to answer the question: What is current copyright status of the item?
 
 ### Primary DAAN metadata fields for determining licenses
 
