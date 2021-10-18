@@ -39,7 +39,7 @@ Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.
 ---------- | ---- | ---- | ---- | -------
 Required license | Required license | | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 Required license | Public domain | Required license | | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
-Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
+Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 
 ### Licenses for 'Blocked' status
