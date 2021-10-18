@@ -23,8 +23,6 @@ License check | Bij de waarde 'Licence check' wordt een geautomatiseerde control
 Required license | Bij de waarde 'Required license' moet er altijd een licentie worden verkregen, ook voor eigen materiaal en door interne gebruikers.
 Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload.
 
-
-### Additional field indicating copyright
 The status 'License check' gives an indication for further research whether the user needs a license. In itself this doesn't say anything about the copyright status of the work. For that, we can check an additional field 'Collections Group' that contains a rough categorization for the whole catalogue.
 
 
