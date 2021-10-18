@@ -35,7 +35,7 @@ License check | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepe
 License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but there are [specific license conditions](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
 License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
 
-### Licenses for 'Required license' status
+### Licenses for 'Required license'
 For items with the 'Required license' status it is less obvious what the rights status is. It is possible that a 'Public domain' classification was given, but the user still needs a license because of ethical or private considerations. On the other hand, copyright might not have been evaulated, but ethical and private considerations require a license. The table below describes several cases where we are able to determine the rights status.
 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
@@ -45,10 +45,10 @@ Required license | Public domain | Required license | | [Other legal restriction
 Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 
-### Licenses for 'Blocked' status
+### Licenses for 'Blocked'
 No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
 
-### Licenses for 'Released' status
+### Licenses for 'Released'
 Items that have a status 'Released' will disappear in the near future. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | ---- | ---- | -------
@@ -56,13 +56,19 @@ Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/
 Released | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/vocab/InC-OW-EU/1.0/)
 Released | Released under license | Assessed, not blocked | | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 
-
-### Licenses for 'License free - Orphan status'
+### Licenses for 'License free'
+#### 'Orphan status'
 NISV doesn't have any orphan works yet.
 
-### Licenses for 'License free - Released by rightsholder' status
+#### 'Released by rightsholder'
+As in 'Released'.
+Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
+---------- | ---- | ---- | ---- | -------
+Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
+Released | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/vocab/InC-OW-EU/1.0/)
+Released | Released under license | Assessed, not blocked | | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 
-### Licenses for 'License free - Public domain' status
+#### 'Public domain'
 For items that are in the public domain, still a license can be required, because of private or ethical restrictions. If there is no restriction, the license is Public Domain mark.
 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
