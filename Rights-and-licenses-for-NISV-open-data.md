@@ -7,7 +7,7 @@ For DAAN collection system the available rights and license information is prima
 
 The challenge for the open data lab is to map the collected license and rights information in DAAN to the online available licenses. Below is an attempt to bring some clear decisions and highlight the necessary fields needed to answer the question: What is current copyright status of the item?
 
-### Primary DAAN metadata fields for determining licenses
+### DAAN metadata fields for determining licenses
 
 DAAN label | Data Flex store | Definitie 
 ---------- | ---------------- | ------ 
