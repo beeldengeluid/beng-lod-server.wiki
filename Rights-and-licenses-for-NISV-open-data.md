@@ -51,11 +51,11 @@ No license available. There is a license available for stuff that is in Public D
 
 ### Licenses for 'Released'
 The value ‘Released’ for nisv.rightslicense will disappear in the near future. Asset items will move to the category 'License free' with a chosen license or publlic domain. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
-Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
+Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.licensecondition | License
 ---------- | ---- | ---- | ---- | -------
 Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
 Released | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/vocab/InC-OW-EU/1.0/)
-Released | Released under license | Assessed, not blocked | | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
+Released | Released under license | Assessed, not blocked | CC-BY, CC-BY-SA | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ### Licenses for 'License free'
 The status 'License free' is chosen from a DAAN centric perspective. Assets are not license free at all, but DAAN users will not have to acquire a DAAN license to have access to these items. This is because the rightsholders have chosen to publish their work under a Creative Commons license or Publlic Domain Mark. So, still the items from 'License free' are available under license conditions.
