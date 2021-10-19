@@ -81,3 +81,4 @@ Public domain | Public domain | Assessed, not blocked | [Public Domain Mark](htt
 
 ## Overview of NISV rights and licenses
 
+![NISV rights and licenses](Images/Rights and licenses - oktober.png)
