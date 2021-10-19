@@ -60,18 +60,18 @@ Released | Released under license | Assessed, not blocked | CC-BY, CC-BY-SA | [C
 ### Licenses for 'License free'
 The status 'License free' is chosen from a DAAN centric perspective. Assets are not license free at all, but DAAN users will not have to acquire a DAAN license to have access to these items. This is because the rightsholders have chosen to publish their work under a Creative Commons license or Publlic Domain Mark. So, still the items from 'License free' are available under license conditions.
 
-#### 'License free - Orphan status'
+#### 'Orphan status'
 NISV doesn't have any orphan works yet.
 
-#### 'License free - Released by rightsholder'
+#### 'Released by rightsholder'
 As in 'Released'.
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.licensecondition | License
 ---------- | ---- | ---- | ---- | -------
-Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
-Released | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/vocab/InC-OW-EU/1.0/)
-Released | Released under license | Assessed, not blocked | CC-BY, CC-BY-SA | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
+License free - Released by rightsholder | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
+License free - Released by rightsholder | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/vocab/InC-OW-EU/1.0/)
+License free - Released by rightsholder | Released under license | Assessed, not blocked | CC-BY, CC-BY-SA | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 
-#### 'License free - Public domain'
+#### 'Public domain'
 For items that are in the public domain, still a license can be required, because of private or ethical restrictions. If there is no restriction, the license is Public Domain mark.
 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | License
