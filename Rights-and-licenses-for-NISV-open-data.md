@@ -15,6 +15,7 @@ Asset Rights: License | nisv.rightslicense | Dit veld wordt gebruikt om het verl
 IPR combined (IPR status) | nisv.iprcombined | Veld dat op basis van de waardes in het veld IPR Metadata 'IPR Terms for re-use' wordt berekend (o.b.v. rights matrix). De waarde in het veld  'IPR Status' is samen met het veld 'Ethical/Private combine' de bron voor de berekening van de waarde in het veld Asset rights License.
 Ethical/Private combined | nisv.ethicalprivatecombined | Veld dat op basis van de waardes in 'Ethical/Private tabel' wordt berekend (o.b.v. rights matrix). De waarde in het veld 'Ethical/Private combine' is samen met het veld 'IPR Status' de bron voor de berekening van de waarde in het veld Asset rights License.
 Collection groups | nisv.collectionsgroup.collectionsgroup.dir | Zeer grove indeling van de catalogus, bedoeld ter ondersteuning bij het zoeken op de portal. Op basis van business rules wordt de juist Collection Groups toegekend bij automatische instroom RTV. Op de MPP kan de Collection Group gebruikt worden als ingang. Het is een bewuste keuze geweest om het aantal klein te houden. Op dit moment zijn er 7 in gebruik (Commerciële omroepen, Publieke omroepen, Regionale omroepen, Beeld en Geluid, Handelsplaten, Overige en Tweede Kamer). Er is verder er geen andere logica dan ‘zoekingang’ gebouwd op dit veld.
+License condition | licenseconditions.list | Voorwaarden voor (her)gebruik, zoals CC-BY-SA.
 
 For each asset the field **nisv.rightslicense** has a status value that indicates what type of license is appropriate for the user.
 
