@@ -58,6 +58,8 @@ Released | Orphan status | | | [EU Orphan Work](http://rightsstatements.org/voca
 Released | Released under license | Assessed, not blocked | | [CC-BY](https://creativecommons.org/licenses/by/4.0/), [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ### Licenses for 'License free'
+The status 'License free' is chosen from a DAAN centric perspective. Assets are not license free at all, but DAAN users will not have to acquire a DAAN license to have access to these items. This is because the rightsholders have chosen to publish their work under a Creative Commons license or Publlic Domain Mark. So, still the items from 'License free' are available under license conditions.
+
 #### 'Orphan status'
 NISV doesn't have any orphan works yet.
 
