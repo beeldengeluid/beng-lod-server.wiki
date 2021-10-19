@@ -78,3 +78,6 @@ Status | nisv.iprcombined | nisv.ethicalprivatecombined | License
 ---------- | ---- | ---- | -------
 Public domain | Public domain | Required license | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
 Public domain | Public domain | Assessed, not blocked | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
+
+## Overview of NISV rights and licenses
+
