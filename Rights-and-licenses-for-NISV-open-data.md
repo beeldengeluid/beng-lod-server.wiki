@@ -35,6 +35,7 @@ Status | nisv.collectionsgroup.collectionsgroup.dir | License
 License check | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepen', 'Handelsplaten' | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but there are [specific license conditions](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
 License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
+License check |  | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
 
 ### Licenses for 'Required license'
 For items with the 'Required license' status it is less obvious what the rights status is. It is possible that a 'Public domain' classification was given, but the user still needs a license because of ethical or private considerations. On the other hand, copyright might not have been evaulated, but ethical and private considerations require a license. The table below describes several cases where we are able to determine the rights status.
