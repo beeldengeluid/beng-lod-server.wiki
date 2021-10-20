@@ -34,8 +34,8 @@ Status | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | -------
 License check | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepen', 'Handelsplaten' | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 License check | 'Tweede Kamer' | In Copyright (Staat de Nederlanden is owner), but there are [specific license conditions](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf).
-License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
-License check |  | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)?
+License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
+License check |  | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 ### Licenses for 'Required license'
 For items with the 'Required license' status it is less obvious what the rights status is. It is possible that a 'Public domain' classification was given, but the user still needs a license because of ethical or private considerations. On the other hand, copyright might not have been evaulated, but ethical and private considerations require a license. The table below describes several cases where we are able to determine the rights status.
@@ -48,7 +48,12 @@ Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [
 
 
 ### Licenses for 'Blocked'
-No license available. There is a license available for stuff that is in Public Domain that has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or prvate) reasons. 
+There is a license available for stuff that is in Public Domain and has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or private) reasons. Still, items that are Blocked without any additional IPR information (and therefor not in Public Domain), can be classified according to the Collection Group (like for status 'License check'). Any suggestions to improve licensing for items with status Blocked are welcome!
+
+Status | nisv.iprcombined | nisv.collectionsgroup.collectionsgroup.dir | License
+---------- | ------ | ---- | -------
+Blocked | | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepen', 'Handelsplaten' | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
+Blocked | | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 ### Licenses for 'Released'
 The value ‘Released’ for nisv.rightslicense will disappear in the near future. Asset items will move to the category 'License free' with a chosen license or publlic domain. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
