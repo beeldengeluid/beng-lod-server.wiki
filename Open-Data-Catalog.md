@@ -92,7 +92,7 @@ Another example (JSON-LD) formatted:
 
 ## Data Catalog
 While working on the conversion of the Dataset Spreadsheet to proper schema.org Datasets, awareness arose that we have actually multiple datacatalogs at NISV. Some of the public domain datasets are published on the platform 'Open Beelden'. Some of these datasets are also published via other routes on other platforms, like EUScreen or Wikimedia. Therefor, it seems reasonable to not only group our datasets in one datacatalog 'Sound and Vision', but differentiate in the platforms that contain multiple datasets.
-So, the intitial dataset is http://data.beeldengeluid.nl/id/datacatalog/001, providing *all* our open datasets. But, as future use cases might require, we also foresee (and publish) a data catalog 'Soundcloud', grouping datasets that are published on the [platform 'Soundcloud'](https://soundcloud.com/beeldengeluid). This way, we have a [data catalog that contains only soundcloud datasets](http://data.beeldengeluid.nl/id/datacatalog/002), that are also part of the general data catalog, containing not only soundcloud, but everything. 
+So, the intitial dataset is http://data.beeldengeluid.nl/id/datacatalog/001, providing *all* our open datasets. But, as future use cases might require, we also foresee (and publish) a data catalog 'Soundcloud', grouping datasets that are published on the [platform 'Soundcloud'](https://soundcloud.com/beeldengeluid). This way, we have a [data catalog that contains only soundcloud datasets](http://data.beeldengeluid.nl/id/datacatalog/002), where these datasets are also part of the general data catalog. 
 
 * Example data catalog published at <http://data.beeldengeluid.nl/id/datacatalog/002>:
 ```
