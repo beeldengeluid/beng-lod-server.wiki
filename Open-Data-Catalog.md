@@ -177,7 +177,3 @@ When the datasets endpoint are available on the beng-lod server, the Open API sp
 [[Images/open_data_lab.png]]
 
 **Note:** the GTAA is published under the namespace ```http://data.beeldengeluid.nl/gtaa/{concept notation}|{conceptscheme name}```. In the beng-lod-server we have added a wrapper around the current SKOS Concept publication, making it possible to get proper RDF in any serialization: ```http://data.beeldengeluid.nl/concept/{concept notation}```. After the current thesaurus project has finished, we will be able to refer to the new open interface to the GTAA, also under the data.beeldengeluid.nl domain. It is wise to communicate with the development team about this, so that we have mutual understanding and a better outcome.
-
-**To be discussed:** The ID for catalogue resources is currently an internal item ID prefixed with the path ```/resource/{daan_type}/{daan_id}```. It is probably better to standardize on the path ```/id/{daan_type}/{daan_id}```, so that we get identifiers like ```http://data.beeldengeluid.nl/id/program/2101608170159135731```
-
-**Note:** The LOD server is still experimental. Because copyright is always tricky, we still have the server behind the VPN on the 'internal' network at the subdomain: ```data.rdlabs.beeldengeluid.nl```
