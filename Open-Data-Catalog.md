@@ -5,6 +5,7 @@ Some of the information about these open datasets is collected within several we
 
 ## Requirement Datasets
 The datasets that the beng-lod-server now publishes are grouped in a [DataCatalog](https://schema.org/DataCatalog), a class that is described in the schema.org vocabulary. We follow the [requirements for datasets](https://netwerk-digitaal-erfgoed.github.io/requirements-datasets/) as specified by the Dutch Heritage Network (NDE).
+The schema.org model is closely related to the DCAT model, as can be seen in the graphical model overview [here](https://www.w3.org/TR/vocab-dcat-2/#dcat-sdo).
 
 ## Dataset spreadsheet
 As part of the work we do to publish our Media Catalogue in LOD, we created a workflow that enables product owners (like Jesse) and data managers (like Dimitra) to edit a Google spreadsheet. Any open dataset that is published can be added and desribed here, using simple tabular formatted data entry. This document is read by a [client program](https://github.com/beeldengeluid/beng-lod-server/blob/%2313_publish_jsonld_datasets/src/util/DatasetSheetImporter.py) that imports the data from the spreadsheet and converts it to RDF.
