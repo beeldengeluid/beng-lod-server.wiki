@@ -87,4 +87,4 @@ License free - Public domain | Public domain | Assessed, not blocked | [Public D
 
 ## Overview of NISV rights and licenses
 
-[[Images/Rights and licenses - oktober.png]]
+[[Images/Rights and licenses - oktober_02.png]]
