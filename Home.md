@@ -12,4 +12,6 @@ This LOD server transforms the JSON data about our archive assets into RDF repre
 
 The beng-lod-server also provides information about the open datasets that NISV is publishing. These datasets are part of an [open data catalog](https://github.com/beeldengeluid/x-omgeving/wiki/Open-Data-Catalog).
 
+Please take note of the fact that the data catalog is loaded from the file ```resource/data_catalog.ttl```. This Turtle file can be generated using [beng-dataset-importer](https://github.com/beeldengeluid/beng-dataset-importer) that includes the information from a shared spreadsheet that holds the dataset information. Once the file is refreshed to the beng-lod-server master branch, a push is necessary to have the changes deployed. 
+
 [Here](https://drive.google.com/drive/folders/1X11EQdiMdxyKcAHGyT9YGV5IcyjmVagy?usp=sharing) are some interesting documents with links.
