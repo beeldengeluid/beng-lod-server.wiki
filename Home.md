@@ -10,4 +10,6 @@ If content is playable or viewable online, a link to the General Public Portal p
 
 This LOD server transforms the JSON data about our archive assets into RDF representations, each accessible online via its unique identifier. This enables us to collect item descriptions and load them into a triple store, a special database for RDF data. This provides us with a SPARQL service that enables us to search and visualise the data. This potentially gives us possibilities that are not currently available in DAAN or the Media Suite, part of our work will be to discover these new opportunities.
 
-The beng-lod-server also provides information about the open datasets that NISV is publishing. These datasets are part of an [open data catalog](https://github.com/beeldengeluid/beng-lod-server/wiki/Open-Data-Catalog).
+The beng-lod-server also provides information about the open datasets that NISV is publishing. These datasets are part of an [open data catalog](https://github.com/beeldengeluid/x-omgeving/wiki/Open-Data-Catalog).
+
+[Here](https://drive.google.com/drive/folders/1X11EQdiMdxyKcAHGyT9YGV5IcyjmVagy?usp=sharing) are some interesting documents with links.
