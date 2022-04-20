@@ -1,10 +1,12 @@
 Welcome to the beng-lod-server wiki!
-
 The LOD server for Beeld en Geluid (beng) serves items from the NISV catalogue management system (DAAN) as linked data. It also provides a mechanism to get data in different profiles, using [profile negotiation](https://www.w3.org/TR/dx-prof-conneg/) (this is intended to become a W3C recommendation). 
 Currently, the NISV proprietary schema and the [schema.org ontology](https://schema.org/) are the available profiles.
 
-Publishing beng data as linked data means that each series, season, program and scene description has its own unique identifier, or [CoolURI](https://www.w3.org/TR/cooluris/). This is a stable HTTP URI that provides data about the resource. When you navigate to this url in your browser, you see an HTML page metadata about that item, expressed in the RDF format. _(Note that the HTML page is not implemented yet.)_
-RDF is the standard framework for making data interoperable on the web, resulting in linked data. Another dataset might link now to a catalogue item, using its URI. So, for example, if the KB has a book, they can link to the TV programme that was an adaptation of the book. We can also link to other datasets ourselves. So, if we have a program starring 'André van Duin', we can link from our GTAA term to the wikidata entry, to gain additional information about the actor/presenter. The link can also be set in the other direction, so people interested about 'André van Duin' can find all the related material in our archive.
+Publishing beng data as linked data means that each series, season, program and scene description has its own unique identifier, or [CoolURI](https://www.w3.org/TR/cooluris/). This is a stable HTTP URI that provides data about the resource. When you navigate to this url in your browser, you see an HTML page metadata about that item, expressed in the RDF format. _(Note that the HTML page is under construction)_
+RDF is the standard framework for making data interoperable on the web, resulting in linked data. Another dataset might link now to a catalogue item, using its URI. So, for example, if the Royal Library (KB) has a book, it can be linked to the TV programme that was an adaptation of the book. Further on, the TV program can link to a concept from the common thesaurus audiovisual archives (GTAA) that again is linked from a  wikidata entry, where additional general information about the writer/actor/presenter can be found. Because of general availability of open datasets and use of shared standards and vocabulary, these links can be traversed starting from different corners of the web. 
+
+
+The link can also be set in the other direction, so people interested about 'André van Duin' can find all the related material in our archive.
 
 If content is playable or viewable online, a link to the General Public Portal page for the item is provided in the metadata, allowing people to find the location and view the material.
 
