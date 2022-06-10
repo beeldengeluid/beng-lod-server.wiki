@@ -3,7 +3,7 @@ Welcome to the beng-lod-server wiki!
 The LOD server for Beeld en Geluid (beng) serves items from the NISV catalogue management system (DAAN) as linked data. It also provides a mechanism to get data in different profiles, using [profile negotiation](https://www.w3.org/TR/dx-prof-conneg/) (this is intended to become a W3C recommendation). 
 Currently, the NISV proprietary schema and the [schema.org ontology](https://schema.org/) are the available profiles.
 
-Publishing NISV data as linked data means that each series, season, program and scene description has its own unique identifier, or [CoolURI](https://www.w3.org/TR/cooluris/). Using this stable HTTP URI, a data description about the resource is provided. When you navigate to this URI in your browser, an HTML lod-view page is shown (todo: link to lod-view).
+Publishing NISV data as linked data means that each series, season, program and scene description has its own unique identifier, or [CoolURI](https://www.w3.org/TR/cooluris/). Using this stable HTTP URI, a data description about the resource is provided. When you navigate to this URI in your browser, an HTML lod-view page is shown.
 
 Behind the scenes, this LOD server transforms the JSON payload coming from the archive, into RDF representations, each accessible online via its unique identifier. This enables us to collect item descriptions and load them into a triple store, a special database for RDF data. This provides us with a SPARQL service that enables us to search and visualise the data. 
 
