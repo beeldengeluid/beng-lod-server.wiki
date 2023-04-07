@@ -10,8 +10,6 @@ If content is playable or viewable online, a link to the General Public Portal p
 
 The beng-lod-server also provides information about the open datasets that NISV is publishing. These datasets are part of an [open data catalog](https://github.com/beeldengeluid/x-omgeving/wiki/Open-Data-Catalog).
 
-Please take note of the fact that the data catalog is loaded from the file ```resource/data_catalog.ttl```. This Turtle file can be generated using [beng-dataset-importer](https://github.com/beeldengeluid/beng-dataset-importer) that includes the information from a shared spreadsheet that holds the dataset information. Once the file is refreshed to the beng-lod-server master branch, a push is necessary to have the changes deployed. 
-
-[**NOTE**: In the future design we prepare to accommodate for this dataset information in the triple store] 
+Please take note of the fact that the data catalog is loaded from the file ```data_catalog.ttl```. This Turtle file can be generated using [beng-dataset-importer](https://github.com/beeldengeluid/beng-dataset-importer) that includes the information from a shared spreadsheet that holds the dataset information. beng-lod-server queries the triple store that contains the data_catalog file in a named graph. 
 
 [Here](https://drive.google.com/drive/folders/1X11EQdiMdxyKcAHGyT9YGV5IcyjmVagy?usp=sharing) are some interesting documents with links.
