@@ -52,8 +52,8 @@ There is a license available for stuff that is in Public Domain and has [other l
 
 Status | nisv.iprcombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ------ | ---- | -------
-Blocked | | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepen', 'Handelsplaten' | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
-Blocked | | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
+Blocked | None or 'Blocked' | 'Commerciële omroepen', 'Publieke omroepen', 'Regionale omroepen', 'Handelsplaten' | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
+Blocked | None or 'Blocked' | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 ### Licenses for 'Released'
 The value ‘Released’ for nisv.rightslicense will disappear in the near future. Asset items will move to the category 'License free' with a chosen license or publlic domain. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
