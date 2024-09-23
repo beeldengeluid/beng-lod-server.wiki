@@ -43,7 +43,7 @@ For items with the 'Required license' status it is less obvious what the rights 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | ---- | ---- | -------
 Required license | Required license | | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
-Required license | Public domain | Required license | | [Other legal restrictions](https://rightsstatements.org/page/NoC-OKLR/1.0/?language=nl)
+Required license | Public domain | Required license | | [Other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/)
 Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 Required license | Required license | Required license | 'Beeld en Geluid', 'Overige' | ???
 
