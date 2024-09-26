@@ -1,11 +1,11 @@
-This page is dedicated to describe the way rights are stored within DAAN and the mapping of this information to license URL's to be used on the web. Because the beng-lod servers aims to provide the collction items in an open data environment, we need to append license information about the items. For a user of the open data it is important to know with item based granularity whether the item is in copyright or published under a Creative Commons license. This is described further in the architecture pattern [here ](https://dera.netwerkdigitaalerfgoed.nl/index.php/Auteursrechten_en_licenties).
+This page is dedicated to describe the way rights are stored within DAAN and the mapping of this information to license URL's to be used on the web. Because the beng-lod servers aims to provide the collection items in an open data environment, we need to append license information about the items. For a user of the open data it is important to know per item whether it is in copyright or published under a Creative Commons license. This is described further in the architecture pattern [here ](https://dera.netwerkdigitaalerfgoed.nl/index.php/Auteursrechten_en_licenties).
 
 For online digital heritage there are guidelines to publish items including the rights status: [rightsstatements.org](https://rightsstatements.org/en/)
 Even more, there are several [Creative Commons licences](https://creativecommons.nl/uitleg/) available that creators of creative works can use to permit users several ways of (re-)use of published content. 
 
 For DAAN collection system the available rights and license information is primarily collected to answer the question: Does the current user need a license or is the item blocked?
 
-The challenge for the open data lab is to map the collected license and rights information in DAAN to the online available licenses. Below is an attempt to bring some clear decisions and highlight the necessary fields needed to answer the question: What is current copyright status of the item?
+The challenge for open data is to map the collected license and rights information in DAAN to the online available licenses. Below is an attempt to bring some clear decisions and highlight the necessary fields needed to answer the question: What is current copyright status of the item?
 
 ## DAAN metadata fields for determining licenses
 
@@ -28,7 +28,7 @@ Required license | Bij de waarde 'Required license' moet er altijd een licentie 
 Orphan status | De waarde 'Orphan status' heeft als gevolg dat het materiaal direct kan worden gedownload.
 
 ### Licenses for 'License check' status
-The status 'License check' gives an indication for further research whether the user needs a license. In itself this doesn't say anything about the copyright status of the work. For that, we can check an additional field 'Collections Group' that contains a rough categorization for the whole catalogue.
+The status 'License check' gives an indication for further research whether the user needs a license. In itself this doesn't say anything about the copyright status of the work. For that, we can check an additional field 'Collections Group' that contains a rough categorization for the whole catalogue. When we can't determine the exact status of the item, we choose to assign the [In Copyright](http://rightsstatements.org/vocab/InC/1.0/) license.
 
 Status | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | -------
@@ -38,17 +38,17 @@ License check | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http:
 License check |  | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 ### Licenses for 'Required license'
-For items with the 'Required license' status it is less obvious what the rights status is. It is possible that a 'Public domain' classification was given, but the user still needs a license because of ethical or private considerations. On the other hand, copyright might not have been evaulated, but ethical and private considerations require a license. The table below describes several cases where we are able to determine the rights status.
+For items with the 'Required license' status it is less obvious what the rights status is. It is possible that a 'Public domain' classification was given, but the user still needs a license because of ethical or private considerations. On the other hand, copyright might not have been evaluated, but ethical and private considerations require a license. The table below describes several cases where we are able to determine the rights status. When we can't determine the exact status of the item, we choose to assign the [In Copyright](http://rightsstatements.org/vocab/InC/1.0/) license.
 
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ---- | ---- | ---- | -------
 Required license | Required license | | Commerciële omroepen, Publieke omroepen, Regionale omroepen, Handelsplaten | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 Required license | Public domain | Required license | | [Other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/)
 Required license | MISSING | Required license | 'Beeld en Geluid', 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
-Required license | Required license | Required license | 'Beeld en Geluid', 'Overige' | ???
+Required license | Required license | Required license | 'Beeld en Geluid', 'Overige' | [In Copyright](http://rightsstatements.org/vocab/InC/1.0/)
 
 ### Licenses for 'Blocked'
-There is a license available for stuff that is in Public Domain and has [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/), but there is no license available for items that are In Copyright, but are blocked for other (ethical or private) reasons. Still, items that are Blocked without any additional IPR information (and therefor not in Public Domain), can be classified according to the Collection Group (like for status 'License check'). Any suggestions to improve licensing for items with status Blocked are welcome!
+There is a license available for items that are in Public Domain, but have [other legal restrictions](http://rightsstatements.org/vocab/NoC-OKLR/1.0/). On the other hand, there is no license available for items that are In Copyright, but are blocked for other (ethical or private) reasons. Still, items that are Blocked without any additional IPR information (and therefor not in Public Domain), can be classified according to the Collection Group (like for status 'License check'). Any suggestions to improve licensing for items with status Blocked are welcome! When we can't determine the exact status of the item, we choose to assign the [In Copyright](http://rightsstatements.org/vocab/InC/1.0/) license.
 
 Status | nisv.iprcombined | nisv.collectionsgroup.collectionsgroup.dir | License
 ---------- | ------ | ---- | -------
@@ -56,7 +56,12 @@ Blocked | None or 'Blocked' | 'Commerciële omroepen', 'Publieke omroepen', 'Reg
 Blocked | None or 'Blocked' | 'Beeld en Geluid' or 'Overige' | [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/)
 
 ### Licenses for 'Released'
-The value ‘Released’ for nisv.rightslicense will disappear in the near future. Asset items will move to the category 'License free' with a chosen license or publlic domain. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
+The value ‘Released’ for nisv.rightslicense will disappear in the near future. Asset items will move to the category 'License free' with a chosen license or public domain. For now, rightsholders that have their items released can choose a license from a popup window in DAAN and the result will be written in the field **nisv.licensecondition**. 
+
+NB: Please note that 'Released'-items that have a nisv.iprcombined value 'Orphan status' belong to tenant EYE, so they are not part of the NISV open data. 
+
+While looking for a better solution, we currently choose to assign the [Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/) license when we can't determine the exact license of the item.
+
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.licensecondition | License
 ---------- | ---- | ---- | ---- | -------
 Released | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
@@ -71,6 +76,7 @@ NISV doesn't have any orphan works yet.
 
 #### 'Released by rightsholder'
 As in 'Released'.
+
 Status | nisv.iprcombined | nisv.ethicalprivatecombined | nisv.licensecondition | License
 ---------- | ---- | ---- | ---- | -------
 License free - Released by rightsholder | Public domain | | | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)
